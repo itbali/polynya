@@ -1,0 +1,1 @@
+[{"until":"window.GS&&GS.ready","timeout":60000,"must":1},{"wait":4500},{"eval":"JSON.stringify(['cut',GS.mode,GS.zone])"},{"key":"Space"},{"wait":2500},{"shot":"k1"},{"eval":"JSON.stringify(['after',GS.mode,GS.zone,GS.boss])"},{"wait":5000},{"shot":"k2"},{"eval":"JSON.stringify(['after',GS.mode,GS.zone,GS.boss,GS.hp])"}]

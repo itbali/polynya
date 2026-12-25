@@ -1,0 +1,1 @@
+[{"wait":1200},{"eval":"document.querySelectorAll('a.c')[1].click();1"},{"wait":14000},{"shot":"x"},{"eval":"location.pathname"},{"click":[640,360]},{"wait":1500},{"shot":"y"}]

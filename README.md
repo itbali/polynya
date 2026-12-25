@@ -24,7 +24,7 @@
 Собрать самому (Godot 4.7.2 с шаблонами экспорта):
 
 ```
-/Applications/Godot.app/Contents/MacOS/Godot --headless --path game --import   # один раз, несколько минут
+/Applications/Godot.app/Contents/MacOS/Godot --headless --path game --import   # один раз; сжатие текстур может занять час и больше
 tools/build_to.sh build && python3 serve.py 8060                               # http://127.0.0.1:8060/build/index.html
 ```
 

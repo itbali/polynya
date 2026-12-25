@@ -1,0 +1,1 @@
+[{"until":"window.GS&&GS.mode=='play'","timeout":150000,"must":1},{"wait":25000},{"shot":"0"},{"until":"GS.mode=='end'","timeout":200000},{"wait":3000},{"shot":"1"},{"eval":"JSON.stringify([GS.mode,GS.won,GS.fps])"},{"wait":4000},{"shot":"2"}]

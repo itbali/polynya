@@ -1,0 +1,1 @@
+[{"wait": 3000}, {"until": "document.querySelector('canvas')&&(!document.getElementById('status')||getComputedStyle(document.getElementById('status')).visibility=='hidden'||!document.getElementById('status').isConnected)", "timeout": 45000}, {"wait": 4000}, {"shot": "m"}]

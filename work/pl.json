@@ -1,0 +1,3 @@
+[{"until":"window.GS&&GS.ready","timeout":60000,"must":1},{"wait":1500},{"click":[260,627]},{"wait":1500},{"click":[150,312]},{"wait":2500},
+{"eval":"JSON.stringify([GS.mode,GS.hp,GS.zone,GS.pos,GS.weapon])"},{"move":[-200,0]},{"until":"GS.deaths==1","timeout":9000},{"wait":1500},{"shot":"d"},{"wait":2600},{"shot":"e"},{"eval":"JSON.stringify([GS.mode,GS.hp,GS.zone,GS.pos,GS.weapon,GS.boss])"},
+{"key":"KeyW","ms":700},{"wait":300},{"eval":"JSON.stringify(['after W',GS.pos])"},{"eval":"ESCLOCK()"},{"wait":500},{"shot":"f"}]

@@ -1,0 +1,1 @@
+[{"wait":1500},{"shot":"a"},{"eval":"window.scrollTo(0,9999);1"},{"wait":500},{"shot":"b"},{"eval":"JSON.stringify([...document.images].map(i=>[i.src.split('/').pop(),i.naturalWidth]).concat([[document.fonts.check('20px Russo'),document.documentElement.scrollWidth,innerWidth]]))"}]

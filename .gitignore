@@ -28,6 +28,11 @@
 !/work/tools_swift/
 /work/thru/*.json
 /work/thru/*.txt
+!/work/*.json
+!/work/*.py
+!/work/*.sh
+!/work/*.mjs
+!/work/views/
 !/work/ml/
 /work/ml/*
 !/work/ml/*.py

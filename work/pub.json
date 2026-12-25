@@ -1,0 +1,1 @@
+[{"wait": 15000}, {"shot": "load"}, {"until": "window.GS&&GS.ready", "timeout": 300000, "must": 1}, {"eval": "window.T0=performance.now();1"}, {"until": "GS.zone=='Z4'||GS.zone=='Z5'", "timeout": 150000}, {"shot": "a"}, {"eval": "JSON.stringify([GS.mode,GS.zone,GS.kills,GS.deaths])"}, {"eval": "JSON.stringify(HITCH())"}]

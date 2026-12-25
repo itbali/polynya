@@ -1,0 +1,1 @@
+[{"until":"window.GS&&GS.ready","timeout":120000,"must":1},{"wait":15000},{"eval":"JSON.stringify([GS.mode,GS.hp,GS.alive,GS.zone])"},{"shot":"0"},{"click":[260,627]},{"wait":1500},{"eval":"JSON.stringify([GS.mode,GS.hp,GS.alive,GS.zone])"},{"shot":"1"},{"wait":9000},{"eval":"JSON.stringify([GS.mode,GS.hp,GS.alive,GS.zone,document.pointerLockElement?1:0])"},{"shot":"2"}]

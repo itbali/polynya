@@ -1,0 +1,9 @@
+import {spawn} from 'node:child_process'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+const prof=fs.mkdtempSync(path.join(os.tmpdir(),'wp-')),port=9950; const ch=spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',['--headless=new','--mute-audio','--no-first-run',`--remote-debugging-port=${port}`,`--user-data-dir=${prof}`,'about:blank'],{stdio:'ignore'});
+const sl=ms=>new Promise(r=>setTimeout(r,ms)); let t; for(let i=0;i<40;i++){try{t=(await(await fetch(`http://127.0.0.1:${port}/json`)).json()).find(x=>x.type==='page');if(t)break}catch{}await sl(250)}
+const ws=new WebSocket(t.webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);let id=0,p=new Map(),bytes=0;ws.onmessage=e=>{const m=JSON.parse(e.data);if(m.id)p.get(m.id)?.(m);if(m.method==='Network.dataReceived')bytes+=m.params.encodedDataLength};
+const c=(method,params={})=>new Promise(r=>{p.set(++id,r);ws.send(JSON.stringify({id,method,params}))});
+await c('Page.enable');await c('Network.enable');await c('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:2,mobile:true});await c('Emulation.setTouchEmulationEnabled',{enabled:true});
+await c('Page.navigate',{url:process.argv[2]});await sl(6000);const v=async x=>(await c('Runtime.evaluate',{expression:x,returnByValue:true})).result.result.value;
+console.log(await v('location.href'),'| грубый указатель:',await v("matchMedia('(pointer:coarse)').matches"),'точный:',await v("matchMedia('(any-pointer:fine)').matches"),'| скачано КБ',Math.round(bytes/1024));
+const s=await c('Page.captureScreenshot',{format:'jpeg',quality:70});fs.writeFileSync('work/web/phone.jpg',Buffer.from(s.result.data,'base64'));ws.close();ch.kill('SIGKILL');await sl(300);fs.rmSync(prof,{recursive:true,force:true});process.exit(0)

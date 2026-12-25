@@ -1,0 +1,4 @@
+[{"n":"a_rifle","p":[0,0,-14],"yaw":0,"give":"rifle","f":40,"hud":true},
+ {"n":"b_rifle_fire","p":[0,0,-14],"yaw":0,"fire":0.5,"f":10,"hud":true},
+ {"n":"c_wrench","p":[0,0,-14],"yaw":0,"give":"wrench","f":40,"hud":true},
+ {"n":"d_wrench_sw","p":[0,0,-14],"yaw":0,"swing":0.7,"f":10}]

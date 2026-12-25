@@ -1,0 +1,1 @@
+[{"until":"window.GS&&GS.ready","timeout":90000,"must":1},{"until":"GS.mode=='end'","timeout":400000},{"wait":4000},{"eval":"AUD()"}]

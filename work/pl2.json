@@ -1,0 +1,1 @@
+[{"until":"window.GS&&GS.ready","timeout":60000,"must":1},{"wait":1500},{"click":[260,627]},{"wait":1500},{"click":[150,312]},{"eval":"window.T0=performance.now();window.LG=[];setInterval(()=>LG.push([Math.round(performance.now()-T0),GS.hp,GS.deaths,GS.alive]),500)"},{"wait":15000},{"eval":"JSON.stringify(LG)"},{"shot":"g"}]

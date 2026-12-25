@@ -1,0 +1,1 @@
+[{"until": "window.GS&&GS.ready", "timeout": 120000, "must": 1}, {"wait": 1500}, {"click": [260, 627]}, {"wait": 3500}, {"shot": "0"}]

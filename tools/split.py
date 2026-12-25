@@ -25,11 +25,11 @@ src=lambda n: re.sub(r'\.(import|remap)$','',n)
 raw=lambda n: re.sub(r'-[0-9a-f]{32}\..*$','',os.path.basename(n)) if '.godot/imported/' in n else None
 G='game/level/'; mats=json.load(open('game/data/materials.json')); LAST=[p[0] for p in PK].index(os.environ['LASTK']) if os.environ.get('LASTK') else max(i for i,p in enumerate(PK) if os.path.exists(f'{G}{p[2][-1]}.glb'))
 def words(o): return {o} if isinstance(o,str) else set().union(*map(words,o.values() if isinstance(o,dict) else o)) if isinstance(o,(dict,list)) and o else set()
+OLD=json.load(open('tools/packs.json')) # состав выпусков, в которых появлялись главы: списки файлов из их пакетов
 class Pack: # что было в выпуске главы и чего просят её зоны
     def __init__(s,name,rel,zones,rx):
         s.name,s.rx=name,rx and re.compile(rx); s.old=set(); s.need=set()
-        for q in glob.glob(f'snapshots/{rel}/*.pck'):
-            if q.endswith('index.pck') or name!='index': s.old|={nm(e) for e in read(q)[2]}
+        s.old=set(OLD[rel])
         s.was={os.path.basename(n)[:-7] for n in s.old if n.endswith('.import')} # исходник был и раньше, сменился только формат
         for z in zones:
             if os.path.exists(f'{G}{z}.json'): s.need|=set(re.findall(r'"([A-Za-z0-9_]{4,})"',open(f'{G}{z}.json').read()))|{z}
