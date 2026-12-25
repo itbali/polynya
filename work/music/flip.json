@@ -1,0 +1,12 @@
+{
+ "caption": "gravity turns upside down, floating between sky and sea, shimmering glass arpeggios, reversed piano, swelling warm synth pads, airy wordless voice, gentle weightless pulse, awe, sci-fi game soundtrack, instrumental",
+ "sec": 100.0,
+ "seed": 34,
+ "bpm": 96,
+ "key": null,
+ "dit": "acestep-v15-turbo",
+ "lm": "none",
+ "load_s": 24.2,
+ "gen_s": 46.0,
+ "model": "ACE-Step 1.5 (MIT)"
+}

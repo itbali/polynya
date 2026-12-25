@@ -1,0 +1,12 @@
+{
+ "caption": "rising cinematic tension, pulsing low synth, ticking percussion, dissonant strings swelling, scientific experiment going wrong, sci-fi thriller, instrumental",
+ "sec": 60.0,
+ "seed": 17,
+ "bpm": 136,
+ "key": "E♭ minor",
+ "dit": "acestep-v15-turbo",
+ "lm": "acestep-5Hz-lm-1.7B",
+ "load_s": 193.5,
+ "gen_s": 277.1,
+ "model": "ACE-Step 1.5 (MIT)"
+}

@@ -1,0 +1,12 @@
+{
+ "caption": "quiet tense infiltration aboard an old steel icebreaker, muted analog bass pulse, distant metallic creaks and hull groans, sparse detuned piano notes, soft ticking percussion, held breath, 90s sci-fi shooter soundtrack, instrumental",
+ "sec": 100.0,
+ "seed": 31,
+ "bpm": 84,
+ "key": null,
+ "dit": "acestep-v15-turbo",
+ "lm": "none",
+ "load_s": 25.6,
+ "gen_s": 68.3,
+ "model": "ACE-Step 1.5 (MIT)"
+}

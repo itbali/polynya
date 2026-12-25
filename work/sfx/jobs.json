@@ -1,0 +1,730 @@
+[
+{
+"prompt": "single close 9mm pistol gunshot indoors, sharp crack, concrete room tail",
+"sec": 2.2,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/pistol_1.wav"
+},
+{
+"prompt": "one pistol shot in a concrete corridor, dry punchy transient, short slap echo",
+"sec": 2.2,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/pistol_2.wav"
+},
+{
+"prompt": "single handgun gunshot, tight mechanical slide, small room reverb",
+"sec": 2.2,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/pistol_3.wav"
+},
+{
+"prompt": "single pump-action shotgun blast indoors, huge low punch, metal hall echo tail",
+"sec": 2.8000000000000003,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/shotgun.wav"
+},
+{
+"prompt": "pump-action shotgun being racked once, metallic clack clack, close up",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/pump.wav"
+},
+{
+"prompt": "pistol reload foley, magazine out, magazine in, slide snap, close up",
+"sec": 2.4,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/reload_pistol.wav"
+},
+{
+"prompt": "single shotgun shell pushed into tube magazine, metallic click, close up",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/reload_shotgun.wav"
+},
+{
+"prompt": "electric arc weapon discharge, crackling high voltage tesla zap, short",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/arc_1.wav"
+},
+{
+"prompt": "powerful tesla coil zap burst, buzzing electricity, short",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/arc_2.wav"
+},
+{
+"prompt": "high voltage lightning crackle, sharp electric snap",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/arc_3.wav"
+},
+{
+"prompt": "sci-fi energy weapon charging up, rising electric hum",
+"sec": 2.6,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/charge.wav"
+},
+{
+"prompt": "plasma energy orb launch, deep electric whoosh with crackle",
+"sec": 2.2,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/orb.wav"
+},
+{
+"prompt": "plasma energy orb explosion, electric burst and deep boom",
+"sec": 3.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/orb_hit.wav"
+},
+{
+"prompt": "hand grenade explosion indoors, huge bass boom, debris falling, metal hall reverb",
+"sec": 4.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/explode.wav"
+},
+{
+"prompt": "distant heavy explosion rumble through concrete building",
+"sec": 4.6,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/blast_far.wav"
+},
+{
+"prompt": "fast heavy metal crowbar swing whoosh through air",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/swing_1.wav"
+},
+{
+"prompt": "quick heavy whoosh of a steel bar",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/swing_2.wav"
+},
+{
+"prompt": "short aggressive melee whoosh",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/swing_3.wav"
+},
+{
+"prompt": "crowbar hitting concrete wall, sharp metallic clang",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/clang_1.wav"
+},
+{
+"prompt": "steel crowbar hits thick metal pipe, ringing clang",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/clang_2.wav"
+},
+{
+"prompt": "steel bar strikes metal plate, short clank",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/clang_3.wav"
+},
+{
+"prompt": "wet meaty melee impact, body hit, crunch",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/flesh_hit_1.wav"
+},
+{
+"prompt": "heavy blow into flesh, wet thud",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/flesh_hit_2.wav"
+},
+{
+"prompt": "squelchy organic impact",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/flesh_hit_3.wav"
+},
+{
+"prompt": "single suppressed assault rifle shot, tight and punchy, indoor",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/rifle_1.wav"
+},
+{
+"prompt": "one automatic rifle shot in a warehouse, dry crack",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/rifle_2.wav"
+},
+{
+"prompt": "single military rifle gunshot, concrete hall slap echo",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/rifle_3.wav"
+},
+{
+"prompt": "bullet ricochet off metal, whining zing",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/ric_1.wav"
+},
+{
+"prompt": "bullet ricochet, sharp ping and whistle",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/ric_2.wav"
+},
+{
+"prompt": "bullet hits steel plate, bright ping",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/ric_3.wav"
+},
+{
+"prompt": "bullet impact on concrete, dust and small debris",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/hit_concrete_1.wav"
+},
+{
+"prompt": "bullet hits plaster wall, crumbling chips",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/hit_concrete_2.wav"
+},
+{
+"prompt": "gun shot impact into concrete, gritty crack",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/hit_concrete_3.wav"
+},
+{
+"prompt": "bullet impact on metal sheet, clank",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/hit_metal_1.wav"
+},
+{
+"prompt": "bullet hits steel door, dull metallic thunk",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/hit_metal_2.wav"
+},
+{
+"prompt": "bullet punches thin metal, sharp tink",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/hit_metal_3.wav"
+},
+{
+"prompt": "bullet impact in wooden crate, splintering crack",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/hit_wood.wav"
+},
+{
+"prompt": "wooden planks smashed and breaking apart, splinters falling",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/wood_break.wav"
+},
+{
+"prompt": "large thick glass pane shattering, shards falling on tile floor",
+"sec": 2.8000000000000003,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/glass_break.wav"
+},
+{
+"prompt": "dull impact into packed snow and ice, crunch",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/hit_snow.wav"
+},
+{
+"prompt": "small insect creature chittering and clicking, chitin legs tapping, close",
+"sec": 2.2,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/mite_idle.wav"
+},
+{
+"prompt": "small alien creature shrill screech attack leap",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/mite_leap.wav"
+},
+{
+"prompt": "small alien insect squeal of pain",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/mite_pain_1.wav"
+},
+{
+"prompt": "tiny monster yelp, chitinous squeak",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/mite_pain_2.wav"
+},
+{
+"prompt": "small creature hurt screech, short",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/mite_pain_3.wav"
+},
+{
+"prompt": "small alien insect dying shriek, wet crunch",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/mite_die.wav"
+},
+{
+"prompt": "zombie slow raspy breathing groan, gurgling throat, close",
+"sec": 3.2,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/carrier_idle.wav"
+},
+{
+"prompt": "zombie aggressive guttural snarl attack roar",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/carrier_attack.wav"
+},
+{
+"prompt": "zombie grunt of pain, guttural",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/carrier_pain_1.wav"
+},
+{
+"prompt": "undead monster hurt growl, short",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/carrier_pain_2.wav"
+},
+{
+"prompt": "wet choking zombie groan, short",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/carrier_pain_3.wav"
+},
+{
+"prompt": "zombie long death rattle, gurgling exhale, collapsing body",
+"sec": 2.8000000000000003,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/carrier_die.wav"
+},
+{
+"prompt": "alien beast low growl, vibrating throat clicks",
+"sec": 2.6,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/hound_idle.wav"
+},
+{
+"prompt": "alien hound rising ultrasonic howl charging up",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/hound_charge.wav"
+},
+{
+"prompt": "sonic shockwave blast, deep concussive boom with distorted howl",
+"sec": 2.2,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/hound_blast.wav"
+},
+{
+"prompt": "large beast yelp of pain, alien",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/hound_pain_1.wav"
+},
+{
+"prompt": "monstrous dog hurt snarl, short",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/hound_pain_2.wav"
+},
+{
+"prompt": "alien animal pained bark",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/hound_pain_3.wav"
+},
+{
+"prompt": "large alien beast dying howl fading out",
+"sec": 2.6,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/hound_die.wav"
+},
+{
+"prompt": "huge toad-like monster bubbling croak, wet throat",
+"sec": 2.6,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/spitter_idle.wav"
+},
+{
+"prompt": "monster spitting acid, wet hawking splat launch",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/spit.wav"
+},
+{
+"prompt": "acid splash sizzling on metal, corrosive hiss",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/acid_hit.wav"
+},
+{
+"prompt": "big wet monster grunt of pain",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/spitter_pain_1.wav"
+},
+{
+"prompt": "large toad creature hurt gurgle",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/spitter_pain_2.wav"
+},
+{
+"prompt": "slimy beast pained croak",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/spitter_pain_3.wav"
+},
+{
+"prompt": "large slimy monster dying gurgling collapse, wet burst",
+"sec": 2.8000000000000003,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/spitter_die.wav"
+},
+{
+"prompt": "man in gas mask muffled dying grunt, body armor falls on concrete",
+"sec": 2.2,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/soldier_die.wav"
+},
+{
+"prompt": "man in gas mask muffled grunt of pain, short",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/soldier_pain_1.wav"
+},
+{
+"prompt": "muffled male pain grunt through respirator",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/soldier_pain_2.wav"
+},
+{
+"prompt": "short muffled male groan, helmet",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/soldier_pain_3.wav"
+},
+{
+"prompt": "small hovering combat drone, ducted fans whirring, electronic hum",
+"sec": 3.6,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/drone_idle.wav"
+},
+{
+"prompt": "small rapid laser cannon shot, synthetic zap",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/drone_shot.wav"
+},
+{
+"prompt": "small drone exploding, electric fizz and metal debris",
+"sec": 2.4,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/drone_die.wav"
+},
+{
+"prompt": "gigantic alien monster roar, deep multi-layered bellow, huge cavern reverb",
+"sec": 4.6,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/boss_roar.wav"
+},
+{
+"prompt": "gigantic creature roar of pain, deep and distorted, hall reverb",
+"sec": 3.2,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/boss_pain.wav"
+},
+{
+"prompt": "colossal alien monster long dying scream, reality tearing, deep rumble",
+"sec": 6.6,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/boss_die.wav"
+},
+{
+"prompt": "massive creature emerging from an interdimensional portal, deep rumble, electric storm, low horn-like bellow",
+"sec": 6.6,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/boss_emerge.wav"
+},
+{
+"prompt": "dark energy projectile launch, deep whoosh with reversed suction",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/boss_shot.wav"
+},
+{
+"prompt": "colossal fist slams steel floor, massive impact, metal hall shaking",
+"sec": 3.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/boss_slam.wav"
+},
+{
+"prompt": "dark energy beam charging, rising ominous electric whine",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/boss_charge.wav"
+},
+{
+"prompt": "energy shield deflecting a hit, glassy electric ripple",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/shield_hit.wav"
+},
+{
+"prompt": "interdimensional portal power surge, roaring electric vortex, deep bass swell",
+"sec": 5.1,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/portal_surge.wav"
+},
+{
+"prompt": "huge steel blast door grinding open, hydraulic motors, heavy locks releasing",
+"sec": 4.6,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/blast_door.wav"
+},
+{
+"prompt": "industrial sliding metal door opening with pneumatic hiss",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/door_open.wav"
+},
+{
+"prompt": "large industrial turbine pump spinning up, electric motor rising hum",
+"sec": 5.6,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/turbine_start.wav"
+},
+{
+"prompt": "giant tesla coil overload discharge, massive electric crack and hum",
+"sec": 3.2,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/coil.wav"
+},
+{
+"prompt": "heavy industrial lever switch thrown, electric clunk",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/switch.wav"
+},
+{
+"prompt": "chunky mechanical button press, relay click",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/button.wav"
+},
+{
+"prompt": "single heavy boot footstep on concrete",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/step_concrete_1.wav"
+},
+{
+"prompt": "one boot step on gritty concrete floor",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/step_concrete_2.wav"
+},
+{
+"prompt": "single footstep heavy boot concrete, scuff",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/step_concrete_3.wav"
+},
+{
+"prompt": "single heavy boot step on metal grating",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/step_metal_1.wav"
+},
+{
+"prompt": "one footstep on steel catwalk, ringing",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/step_metal_2.wav"
+},
+{
+"prompt": "single boot step on hollow metal floor",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/step_metal_3.wav"
+},
+{
+"prompt": "single boot footstep crunching in deep snow",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/step_snow_1.wav"
+},
+{
+"prompt": "one step on packed snow, crunch",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/step_snow_2.wav"
+},
+{
+"prompt": "boot step crunch ice and snow",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/step_snow_3.wav"
+},
+{
+"prompt": "single boot footstep on ceramic tile floor",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/step_tile_1.wav"
+},
+{
+"prompt": "one boot step on hard tile, small echo",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/step_tile_2.wav"
+},
+{
+"prompt": "single footstep on tiled laboratory floor",
+"sec": 2.0,
+"seed": 11,
+"takes": 2,
+"out": "work/sfx/raw/step_tile_3.wav"
+},
+{
+"prompt": "underground bunker room tone, deep ventilation hum, distant pipes creaking, no music",
+"sec": 30,
+"seed": 11,
+"takes": 1,
+"out": "work/sfx/raw/amb_base.wav"
+},
+{
+"prompt": "huge industrial machine hall ambience, low generator hum, distant metal groans, air handling, no music",
+"sec": 30,
+"seed": 11,
+"takes": 1,
+"out": "work/sfx/raw/amb_hall.wav"
+},
+{
+"prompt": "vast ice cave ambience, low wind moan, ice cracking far away, dripping water, no music",
+"sec": 30,
+"seed": 11,
+"takes": 1,
+"out": "work/sfx/raw/amb_cave.wav"
+},
+{
+"prompt": "arctic blizzard wind howling outside, gusts of snow, no music",
+"sec": 30,
+"seed": 11,
+"takes": 1,
+"out": "work/sfx/raw/amb_wind.wav"
+}
+]

@@ -1,0 +1,12 @@
+{
+ "caption": "abandoned northern soviet town under a hanging ocean, lonely felt piano, warm tape-worn analog synth pads, slow music box, distant wind, tender sadness and wonder, no drums, cinematic sci-fi game soundtrack, instrumental",
+ "sec": 120.0,
+ "seed": 33,
+ "bpm": null,
+ "key": null,
+ "dit": "acestep-v15-turbo",
+ "lm": "none",
+ "load_s": 24.2,
+ "gen_s": 85.1,
+ "model": "ACE-Step 1.5 (MIT)"
+}

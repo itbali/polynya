@@ -1,0 +1,76 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>ПОЛЫНЬЯ — голоса</title><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+@font-face{font-family:Russo;src:url(game/fonts/Russo.ttf)}@font-face{font-family:Exo;src:url(game/fonts/Exo2.ttf)}
+*{box-sizing:border-box}body{margin:0;background:#04080d;color:#dbe8f2;font:17px/1.5 Exo,system-ui,sans-serif}main{max-width:980px;margin:0 auto;padding:44px 24px 80px}
+h1{font:400 clamp(34px,6vw,60px)/1 Russo,sans-serif;margin:0 0 12px}.l{color:#b4c8d7;max-width:60ch;margin:0 0 8px}h2{font:400 23px/1.2 Russo,sans-serif;margin:42px 0 2px;color:#eaf3fa}.s{color:#9fdcf0;margin:0 0 10px;font-size:15.5px}
+.r{display:flex;gap:22px;align-items:center;justify-content:space-between;border-top:1px solid #122029;padding:13px 0}.r p{margin:0;flex:1}.r code{display:block;font:13px/1.4 ui-monospace,Menlo,monospace;color:#7f98ab}
+.p{display:flex;gap:8px}button{font:400 15px/1 Russo,sans-serif;color:#dbe8f2;background:#13212c;border:0;padding:13px 16px;min-width:88px;cursor:pointer}button.n{background:#ffb848;color:#140d02}button:hover,button:focus-visible{outline:2px solid #fff2d6;outline-offset:1px}button.on{box-shadow:inset 0 -4px 0 #ff5a3c}a{color:#ffb848}
+@media(max-width:620px){.r{flex-direction:column;align-items:stretch;gap:10px}button{flex:1}}
+</style></head><body><main><h1>ГОЛОСА</h1><p class="l">Каждую реплику можно послушать в старой и новой озвучке, уже с обработкой, как в игре. У двух реплик сцены с костюмом старой версии нет. Если какая-то не нравится, назовите её код.</p><p class="l"><a href="snapshots/05_suit/index.html">Играть</a></p><section><h2>Вера</h2><p class="s">напарница по рации</p>
+<div class="r"><p>Лёша! Если слышишь меня, надевай костюм! Он в нише, у стены. Температура падает, без него ты замёрзнешь!<code>v_r_suit</code></p><div class="p"><button class="n" data-s="game/audio/v_r_suit.mp3">Стало</button></div></div>
+<div class="r"><p>Лёша, ты живой? Датчики костюма ожили... Слушай меня: портал пробило, станция теряет тепло. Возьми монтировку и выбивай дверь.<code>v_r_start</code></p><div class="p"><button data-s="work/voice_silero/v_r_start.mp3">Было</button><button class="n" data-s="game/audio/v_r_start.mp3">Стало</button></div></div>
+<div class="r"><p>Осторожно, в коридоре что-то двигается. Это не наши. Пистолет должен быть у охраны, дальше по коридору.<code>v_r_corridor</code></p><div class="p"><button data-s="work/voice_silero/v_r_corridor.mp3">Было</button><button class="n" data-s="game/audio/v_r_corridor.mp3">Стало</button></div></div>
+<div class="r"><p>Лаборатория... Они держали образцы в капсулах. Капсулы пустые. Пульт блокировки у дальней стены.<code>v_r_lab</code></p><div class="p"><button data-s="work/voice_silero/v_r_lab.mp3">Было</button><button class="n" data-s="game/audio/v_r_lab.mp3">Стало</button></div></div>
+<div class="r"><p>Техническая лестница ведёт к машинному залу. Там крупные твари, они бьют волной. Не стой на месте!<code>v_r_tunnel</code></p><div class="p"><button data-s="work/voice_silero/v_r_tunnel.mp3">Было</button><button class="n" data-s="game/audio/v_r_tunnel.mp3">Стало</button></div></div>
+<div class="r"><p>Без охлаждения портал не погасить. Запусти все три насоса, тогда откроется склад.<code>v_r_hall</code></p><div class="p"><button data-s="work/voice_silero/v_r_hall.mp3">Было</button><button class="n" data-s="game/audio/v_r_hall.mp3">Стало</button></div></div>
+<div class="r"><p>Давление есть! Склад открыт. Лёш... на внешнем канале кто-то говорит. Это не спасатели.<code>v_r_pumps</code></p><div class="p"><button data-s="work/voice_silero/v_r_pumps.mp3">Было</button><button class="n" data-s="game/audio/v_r_pumps.mp3">Стало</button></div></div>
+<div class="r"><p>Они пришли зачищать, а не спасать. Дальше разлом. Мост держится, но не задерживайся.<code>v_r_clear</code></p><div class="p"><button data-s="work/voice_silero/v_r_clear.mp3">Было</button><button class="n" data-s="game/audio/v_r_clear.mp3">Стало</button></div></div>
+<div class="r"><p>Под тобой двести метров воды и льда. Ищи разрядник «Ольха». Группа Седова пошла с ним к порталу и не вернулась.<code>v_r_cave</code></p><div class="p"><button data-s="work/voice_silero/v_r_cave.mp3">Было</button><button class="n" data-s="game/audio/v_r_cave.mp3">Стало</button></div></div>
+<div class="r"><p>Это последний шлюз. Заряди костюм, собери всё. За дверью то, ради чего нас сюда прислали.<code>v_r_airlock</code></p><div class="p"><button data-s="work/voice_silero/v_r_airlock.mp3">Было</button><button class="n" data-s="game/audio/v_r_airlock.mp3">Стало</button></div></div>
+<div class="r"><p>Его держит поле портала! Разряжай катушки, щит спадёт на несколько секунд. Бей, пока он открыт!<code>v_r_boss</code></p><div class="p"><button data-s="work/voice_silero/v_r_boss.mp3">Было</button><button class="n" data-s="game/audio/v_r_boss.mp3">Стало</button></div></div>
+<div class="r"><p>Работает! Он теряет связь с той стороной. Ещё катушку!<code>v_r_half</code></p><div class="p"><button data-s="work/voice_silero/v_r_half.mp3">Было</button><button class="n" data-s="game/audio/v_r_half.mp3">Стало</button></div></div>
+<div class="r"><p>Господи, Миша! Вот откуда берутся носители... Клещи садятся на голову. Лёша, не подпускай их близко!<code>v_r_misha</code></p><div class="p"><button data-s="work/voice_silero/v_r_misha.mp3">Было</button><button class="n" data-s="game/audio/v_r_misha.mp3">Стало</button></div></div>
+<div class="r"><p>Седов, портал выходит на расчётную мощность. Лёша, проверь щиток в техпосте, свет прыгает.<code>c_intro1</code></p><div class="p"><button data-s="work/voice_silero/c_intro1.mp3">Было</button><button class="n" data-s="game/audio/c_intro1.mp3">Стало</button></div></div>
+<div class="r"><p>Отключай! Седов, отключай!<code>c_intro4</code></p><div class="p"><button data-s="work/voice_silero/c_intro4.mp3">Было</button><button class="n" data-s="game/audio/c_intro4.mp3">Стало</button></div></div>
+<div class="r"><p>Лёша, поле растёт само! Кто-то открывает его с той стороны!<code>c_boss1</code></p><div class="p"><button data-s="work/voice_silero/c_boss1.mp3">Было</button><button class="n" data-s="game/audio/c_boss1.mp3">Стало</button></div></div>
+<div class="r"><p>Поле схлопывается! Держись за что-нибудь!<code>c_end1</code></p><div class="p"><button data-s="work/voice_silero/c_end1.mp3">Было</button><button class="n" data-s="game/audio/c_end1.mp3">Стало</button></div></div>
+<div class="r"><p>Лёша?.. Датчики видят тебя на поверхности. Вертолёт будет через двадцать минут.<code>c_end2</code></p><div class="p"><button data-s="work/voice_silero/c_end2.mp3">Было</button><button class="n" data-s="game/audio/c_end2.mp3">Стало</button></div></div>
+</section>
+<section><h2>Седов</h2><p class="s">руководитель опыта, катсцена и плёнки</p>
+<div class="r"><p>Катушки в норме. Открываем на четыре секунды, берём пробу и закрываем.<code>c_intro2</code></p><div class="p"><button data-s="work/voice_silero/c_intro2.mp3">Было</button><button class="n" data-s="game/audio/c_intro2.mp3">Стало</button></div></div>
+<div class="r"><p>Стоп... Там что-то есть. С той стороны что-то смотрит на нас!<code>c_intro3</code></p><div class="p"><button data-s="work/voice_silero/c_intro3.mp3">Было</button><button class="n" data-s="game/audio/c_intro3.mp3">Стало</button></div></div>
+<div class="r"><p>Журнал Седова, четырнадцатое декабря. Портал держится уже одиннадцать секунд. За ним океан, но без воды. И кристаллы... растут нам навстречу.<code>v_log1</code></p><div class="p"><button data-s="work/voice_silero/v_log1.mp3">Было</button><button class="n" data-s="game/audio/v_log1.mp3">Стало</button></div></div>
+<div class="r"><p>Он не нападает. Он закрывает дверь с той стороны, а мы всё время её открываем. Если он выйдет к нам... значит, держать её больше некому.<code>v_log4</code></p><div class="p"><button data-s="work/voice_silero/v_log4.mp3">Было</button><button class="n" data-s="game/audio/v_log4.mp3">Стало</button></div></div>
+</section>
+<section><h2>Неизвестный</h2><p class="s">человек из «Полюса»</p>
+<div class="r"><p>Группа «Полюс», приказ прежний: свидетелей не оставлять. Объект нужен целым.<code>v_r_ware</code></p><div class="p"><button data-s="work/voice_silero/v_r_ware.mp3">Было</button><button class="n" data-s="game/audio/v_r_ware.mp3">Стало</button></div></div>
+<div class="r"><p>Объект потерян. Свидетель жив. Он нам ещё пригодится.<code>c_end3</code></p><div class="p"><button data-s="work/voice_silero/c_end3.mp3">Было</button><button class="n" data-s="game/audio/c_end3.mp3">Стало</button></div></div>
+</section>
+<section><h2>Миша</h2><p class="s">лаборант за стеклом</p>
+<div class="r"><p>Сюда! Я здесь, за стеклом! Осторожно, они встают!<code>n_help</code></p><div class="p"><button data-s="work/voice_silero/n_help.mp3">Было</button><button class="n" data-s="game/audio/n_help.mp3">Стало</button></div></div>
+<div class="r"><p>Живой человек! Слава богу. Пульт блокировки у дальней стены. Идите, а я пережду здесь. Стекло толстое, тут безопасно.<code>n_talk</code></p><div class="p"><button data-s="work/voice_silero/n_talk.mp3">Было</button><button class="n" data-s="game/audio/n_talk.mp3">Стало</button></div></div>
+<div class="r"><p>Не стреляйте! Я свой!<code>n_shot</code></p><div class="p"><button data-s="work/voice_silero/n_shot.mp3">Было</button><button class="n" data-s="game/audio/n_shot.mp3">Стало</button></div></div>
+<div class="r"><p>Что это?.. Там что-то шевелится!<code>n_what</code></p><div class="p"><button data-s="work/voice_silero/n_what.mp3">Было</button><button class="n" data-s="game/audio/n_what.mp3">Стало</button></div></div>
+<div class="r"><p>Нет! Нет, нет, нет! Снимите его! Снимите!<code>n_grab</code></p><div class="p"><button data-s="work/voice_silero/n_grab.mp3">Было</button><button class="n" data-s="game/audio/n_grab.mp3">Стало</button></div></div>
+</section>
+<section><h2>Гаврилов</h2><p class="s">техник, запись на плёнке</p>
+<div class="r"><p>Ночная смена, техник Гаврилов. Насосы греются, а давление падает. По трубам кто-то ходит. Доложил начальству, велели не выдумывать.<code>v_log2</code></p><div class="p"><button data-s="work/voice_silero/v_log2.mp3">Было</button><button class="n" data-s="game/audio/v_log2.mp3">Стало</button></div></div>
+</section>
+<section><h2>Руднева</h2><p class="s">учёный, запись на плёнке</p>
+<div class="r"><p>Привал у разлома. «Ольха» работает. Если копить заряд, выходит шар, и он сметает всю стаю разом. Седов торопит. Говорит, портал нас ждёт.<code>v_log3</code></p><div class="p"><button data-s="work/voice_silero/v_log3.mp3">Было</button><button class="n" data-s="game/audio/v_log3.mp3">Стало</button></div></div>
+</section>
+<section><h2>Боец «Полюса», старший</h2><p class="s">переклички в бою</p>
+<div class="r"><p>Контакт! Вижу цель!<code>s_contact_1</code></p><div class="p"><button data-s="work/voice_silero/s_contact_1.mp3">Было</button><button class="n" data-s="game/audio/s_contact_1.mp3">Стало</button></div></div>
+<div class="r"><p>Свидетель здесь! Работаем!<code>s_contact_3</code></p><div class="p"><button data-s="work/voice_silero/s_contact_3.mp3">Было</button><button class="n" data-s="game/audio/s_contact_3.mp3">Стало</button></div></div>
+<div class="r"><p>Бросаю гранату!<code>s_gren_2</code></p><div class="p"><button data-s="work/voice_silero/s_gren_2.mp3">Было</button><button class="n" data-s="game/audio/s_gren_2.mp3">Стало</button></div></div>
+<div class="r"><p>Обходи слева!<code>s_flank_1</code></p><div class="p"><button data-s="work/voice_silero/s_flank_1.mp3">Было</button><button class="n" data-s="game/audio/s_flank_1.mp3">Стало</button></div></div>
+<div class="r"><p>Меняю позицию!<code>s_flank_3</code></p><div class="p"><button data-s="work/voice_silero/s_flank_3.mp3">Было</button><button class="n" data-s="game/audio/s_flank_3.mp3">Стало</button></div></div>
+<div class="r"><p>Минус один! Не высовываться!<code>s_down_2</code></p><div class="p"><button data-s="work/voice_silero/s_down_2.mp3">Было</button><button class="n" data-s="game/audio/s_down_2.mp3">Стало</button></div></div>
+<div class="r"><p>Куда он делся?<code>s_lost_2</code></p><div class="p"><button data-s="work/voice_silero/s_lost_2.mp3">Было</button><button class="n" data-s="game/audio/s_lost_2.mp3">Стало</button></div></div>
+</section>
+<section><h2>Боец «Полюса», второй</h2><p class="s">переклички в бою</p>
+<div class="r"><p>Вот он! Огонь!<code>s_contact_2</code></p><div class="p"><button data-s="work/voice_silero/s_contact_2.mp3">Было</button><button class="n" data-s="game/audio/s_contact_2.mp3">Стало</button></div></div>
+<div class="r"><p>Граната!<code>s_gren_1</code></p><div class="p"><button data-s="work/voice_silero/s_gren_1.mp3">Было</button><button class="n" data-s="game/audio/s_gren_1.mp3">Стало</button></div></div>
+<div class="r"><p>Прижми его, я справа!<code>s_flank_2</code></p><div class="p"><button data-s="work/voice_silero/s_flank_2.mp3">Было</button><button class="n" data-s="game/audio/s_flank_2.mp3">Стало</button></div></div>
+<div class="r"><p>У нас потери!<code>s_down_1</code></p><div class="p"><button data-s="work/voice_silero/s_down_1.mp3">Было</button><button class="n" data-s="game/audio/s_down_1.mp3">Стало</button></div></div>
+<div class="r"><p>Цель потеряна. Осмотреться.<code>s_lost_1</code></p><div class="p"><button data-s="work/voice_silero/s_lost_1.mp3">Было</button><button class="n" data-s="game/audio/s_lost_1.mp3">Стало</button></div></div>
+</section>
+<section><h2>Костюм</h2><p class="s">голос системы</p>
+<div class="r"><p>Костюм «Панцирь» активирован. Герметизация завершена. Жизненные показатели в норме.<code>c_suit</code></p><div class="p"><button class="n" data-s="game/audio/c_suit.mp3">Стало</button></div></div>
+<div class="r"><p>Внимание. Жизненные показатели на критическом уровне.<code>k_low</code></p><div class="p"><button data-s="work/voice_silero/k_low.mp3">Было</button><button class="n" data-s="game/audio/k_low.mp3">Стало</button></div></div>
+<div class="r"><p>Обнаружена кровопотеря. Найдите аптечку.<code>k_med</code></p><div class="p"><button data-s="work/voice_silero/k_med.mp3">Было</button><button class="n" data-s="game/audio/k_med.mp3">Стало</button></div></div>
+<div class="r"><p>Заряд костюма исчерпан.<code>k_armor</code></p><div class="p"><button data-s="work/voice_silero/k_armor.mp3">Было</button><button class="n" data-s="game/audio/k_armor.mp3">Стало</button></div></div>
+<div class="r"><p>Заряд костюма восстановлен.<code>k_full</code></p><div class="p"><button data-s="work/voice_silero/k_full.mp3">Было</button><button class="n" data-s="game/audio/k_full.mp3">Стало</button></div></div>
+<div class="r"><p>Сильный удар. Переломов не обнаружено.<code>k_fall</code></p><div class="p"><button data-s="work/voice_silero/k_fall.mp3">Было</button><button class="n" data-s="game/audio/k_fall.mp3">Стало</button></div></div>
+</section></main><script>
+let a=new Audio(),b;document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const same=b===t&&!a.paused;a.pause();b&&b.classList.remove('on');b=t;if(same)return;a=new Audio(t.dataset.s);t.classList.add('on');a.onended=()=>t.classList.remove('on');a.play()});
+</script></body></html>

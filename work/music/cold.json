@@ -1,0 +1,12 @@
+{
+ "caption": "icy cavern ambient, glassy bells, frozen textures, deep low drone, wind-like pads, ominous and beautiful, no drums, cinematic game soundtrack",
+ "sec": 110.0,
+ "seed": 16,
+ "bpm": 75,
+ "key": "C minor",
+ "dit": "acestep-v15-turbo",
+ "lm": "acestep-5Hz-lm-1.7B",
+ "load_s": 193.5,
+ "gen_s": 247.1,
+ "model": "ACE-Step 1.5 (MIT)"
+}

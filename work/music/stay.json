@@ -1,0 +1,12 @@
+{
+ "caption": "bittersweet ending, a man stays behind on the other side to hold the door, solitary cello and distant choir, glass harmonics, slow warm bass swells, sacrifice and peace, no drums, cinematic, instrumental",
+ "sec": 90.0,
+ "seed": 37,
+ "bpm": null,
+ "key": null,
+ "dit": "acestep-v15-turbo",
+ "lm": "none",
+ "load_s": 24.2,
+ "gen_s": 35.1,
+ "model": "ACE-Step 1.5 (MIT)"
+}

@@ -1,0 +1,12 @@
+{
+ "caption": "dark sci-fi ambient, cold arctic research station underground, deep sub drones, distant metallic resonance, sparse detuned analog synth, eerie, minimal, tension, no drums, cinematic game soundtrack",
+ "sec": 120.0,
+ "seed": 11,
+ "bpm": 125,
+ "key": "G major",
+ "dit": "acestep-v15-turbo",
+ "lm": "acestep-5Hz-lm-1.7B",
+ "load_s": 193.5,
+ "gen_s": 169.0,
+ "model": "ACE-Step 1.5 (MIT)"
+}

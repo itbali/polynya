@@ -1,0 +1,12 @@
+{
+ "caption": "driving arctic siege battle music, pounding toms and industrial drums, distorted bass pulse, urgent string ostinato, analog synth arpeggio, blizzard, heroic and desperate last stand, 90s sci-fi shooter soundtrack, instrumental",
+ "sec": 110.0,
+ "seed": 22,
+ "bpm": 138,
+ "key": "D minor",
+ "dit": "acestep-v15-turbo",
+ "lm": "acestep-5Hz-lm-1.7B",
+ "load_s": 116.9,
+ "gen_s": 171.9,
+ "model": "ACE-Step 1.5 (MIT)"
+}

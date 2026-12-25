@@ -1,0 +1,2570 @@
+{
+"c_boss1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 3,
+"artifacts": "",
+"note": "Frightened and urgent, but whispered instead of shouting over noise."
+},
+"c_boss1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 3,
+"artifacts": "",
+"note": "Panicked whisper rather than shouting over noise, but emotionally convincing."
+},
+"c_end1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная паническая подача, всё чётко по тексту."
+},
+"c_end1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing panicked scream, accurate delivery."
+},
+"c_end2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Very convincing delivery, perfectly conveys relief, exhaustion, and soft tone."
+},
+"c_end2_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great performance with authentic breathy exhaustion and relief."
+},
+"c_end3_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличное попадание в холодный, спокойный тон."
+},
+"c_end3_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличное попадание в холодный и сдержанный тон."
+},
+"c_intro1_1": {
+"stress_errors": [
+"техпостЕ"
+],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Calm and natural delivery; incorrect stress on техпосте."
+},
+"c_intro2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Crisp, professional delivery matching the intended tone."
+},
+"c_intro3_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing whisper with great tension and fear."
+},
+"c_intro4_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent panicked shouting, sounds completely natural and immersive."
+},
+"c_intro4_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing panicked screaming with natural native intonation."
+},
+"c_wake_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный ровный компьютерный голос, всё звучит чисто."
+},
+"c_wake_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 5,
+"artifacts": "",
+"note": "Clean, even computer voice delivery matching the brief."
+},
+"k_armor_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 5,
+"artifacts": "",
+"note": "Clear and fitting computer notification delivery."
+},
+"k_armor_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Clear, native AI notification delivery with correct lexical stress."
+},
+"k_full_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Spot-on delivery for a suit computer system."
+},
+"k_low_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Spot-on neutral computer voice delivery and clean pronunciation."
+},
+"k_low_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Clean and perfectly matches the computer voice prompt."
+},
+"k_med_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Clean, precise delivery matching an AI computer voice."
+},
+"k_med_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Clear, perfectly fitting computer voice delivery."
+},
+"n_grab_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent performance, fully captures genuine panic and horror."
+},
+"n_grab_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great panic and agony performance, fully matches the script."
+},
+"n_help_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great panicked delivery, fits the context perfectly."
+},
+"n_help_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great panicked delivery through glass, fully fits the context."
+},
+"n_shot_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Убедительный испуганный крик, полное попадание в задачу."
+},
+"n_shot_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent scream, fully natural and scared delivery."
+},
+"n_talk_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent breathless performance matching the intended relief and pace."
+},
+"n_what_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 3,
+"fits": 3,
+"artifacts": "",
+"note": "Remains a quiet whisper throughout rather than building into panic."
+},
+"n_what_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 4,
+"artifacts": "",
+"note": "Great tense whisper, panic remains suppressed rather than exploding."
+},
+"s_contact_1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing military bark with clear native delivery."
+},
+"s_contact_1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing, aggressive combat shout with authentic native delivery."
+},
+"s_contact_2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great combat shout, authentic delivery."
+},
+"s_contact_3_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing tactical combat shout, fully native delivery."
+},
+"s_down_1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing combat delivery, natural and urgent."
+},
+"s_down_2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Gruff tactical bark fits combat well, though not a full shout."
+},
+"s_down_2_2": {
+"stress_errors": [],
+"word_errors": [
+"высовываться"
+],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Слово «высовываться» проглочено и звучит как «высоваться»."
+},
+"s_flank_3_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Solid combat shout, clear native delivery for a soldier."
+},
+"s_flank_3_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Solid combat shout with authentic native delivery."
+},
+"s_gren_1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing, energetic combat shout with native pronunciation."
+},
+"s_gren_2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing, punchy combat shout with native pronunciation."
+},
+"s_lost_1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent tense tactical whisper, perfectly native."
+},
+"s_lost_1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 4,
+"artifacts": "breath sound",
+"note": "Great low tense delivery, lacks radio filter effect."
+},
+"s_lost_2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Convincing irritated delivery, though recorded dry without radio filter."
+},
+"s_lost_2_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Convincing irritated delivery, though lacks radio processing."
+},
+"v_log1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная актерская работа, точное попадание в задачу и интонацию."
+},
+"v_log1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная передача заворожённой диктовки исследователя."
+},
+"v_log2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная актёрская работа и точное попадание в образ."
+},
+"v_log2_2": {
+"stress_errors": [],
+"word_errors": [
+"а"
+],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great performance; missed conjunction 'а'."
+},
+"v_log3_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная органика, идеальное попадание в бриф и дыхание."
+},
+"v_log3_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing breathlessness and exhausted field report delivery."
+},
+"v_log4_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Идеальное попадание в образ и требуемую подачу."
+},
+"v_log4_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Потрясающая актёрская работа и точное попадание в задачу."
+},
+"v_r_airlock_1": {
+"stress_errors": [
+"зарЯди"
+],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Atmospheric whisper delivery, but normative stress is заряди́."
+},
+"v_r_airlock_3": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный шепот и передача скрытого напряжения."
+},
+"v_r_boss_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Energetic and urgent delivery, fits the combat context well."
+},
+"v_r_boss_3": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Energetic and urgent battle callout, perfectly fits the scene."
+},
+"v_r_cave_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 5,
+"artifacts": "",
+"note": "Good whispered, tense delivery matching the grave context."
+},
+"v_r_cave_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Solid performance, strictly follows script and matches the required tone."
+},
+"v_r_cave_3": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Atmospheric, quiet and grave delivery fits the tense context perfectly."
+},
+"v_r_clear_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Solid native delivery, conveys bitterness and a practical warning."
+},
+"v_r_clear_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing, tense and bitter game delivery."
+},
+"v_r_clear_3": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 3,
+"fits": 3,
+"artifacts": "",
+"note": "Native pronunciation, but needs more bitterness and punch in the first sentence."
+},
+"v_r_corridor_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing whispered delivery that matches the tense gaming context perfectly."
+},
+"v_r_corridor_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный шепот, напряженная и убедительная подача."
+},
+"v_r_half_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great energetic performance matching the intended shouting delivery."
+},
+"v_r_half_3": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great energy, fits the excited game line perfectly."
+},
+"v_r_hall_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 3,
+"fits": 4,
+"artifacts": "slight TTS quality",
+"note": "Clear and focused delivery with a slight synthetic cadence."
+},
+"v_r_hall_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 2,
+"fits": 2,
+"artifacts": "TTS voice",
+"note": "Clear text-to-speech voice with mechanical, unnatural cadence."
+},
+"v_r_lab_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great uneasy whispered delivery, perfectly matches the script and intent."
+},
+"v_r_lab_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 5,
+"artifacts": "",
+"note": "Nicely done, captures the uneasy thinking-aloud atmosphere."
+},
+"v_r_misha_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Superb emotional delivery, genuinely horrified and panicked."
+},
+"v_r_pumps_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная игра, переход в шёпот и тревога отыграны великолепно."
+},
+"v_r_start_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная игра, точное попадание в задачу и динамику сцены."
+},
+"v_r_start_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing, well-paced delivery with natural breathing and tension."
+},
+"v_r_tunnel_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Convincing tactical warning delivery with accurate pronunciation."
+},
+"v_r_hall_4": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 2,
+"fits": 2,
+"artifacts": "tts-like cadence",
+"note": "Too calm and mechanical, lacks the required urgency and worry."
+},
+"v_r_ware_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная сдержанная подача, точное попадание в задачу."
+},
+"c_intro1_3": {
+"stress_errors": [
+"техпостЕ"
+],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 3,
+"fits": 3,
+"artifacts": "stilted pauses",
+"note": "A bit monotonous and synthetic-sounding, misplaced stress on техпосте."
+},
+"c_intro3_3": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing, tense whispered delivery that fits the horror prompt perfectly."
+},
+"c_boss1_4": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 4,
+"artifacts": "",
+"note": "Convincing panic and fear, though not quite at peak storm-yelling volume."
+},
+"s_flank_2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная динамика, одышка и попадание в боевую сцену."
+},
+"v_r_hall_6": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great tense, whispered delivery."
+},
+"v_r_hall_7": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 3,
+"fits": 2,
+"artifacts": "TTS-like inflection",
+"note": "Too calm and measured, lacks urgency and worried tone."
+},
+"v_r_hall_8": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 3,
+"fits": 1,
+"artifacts": "",
+"note": "Calm and slow delivery completely missing the intended urgent mood."
+},
+"s_flank_1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing combat command, natural and well-delivered."
+},
+"s_flank_1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing tactical combat shout, completely native."
+},
+"k_fall_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 5,
+"artifacts": "TTS or synthetic processing",
+"note": "Fits the computer voice prompt very well."
+},
+"v_r_brig_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great whisper delivery, convincing tension and natural colloquial pacing."
+},
+"v_r_hold_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent whispered stealth delivery, perfectly tense and focused."
+},
+"v_r_spotted_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная холодная и выверенная подача."
+},
+"v_r_spotted_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Spot-on cold, controlled and menacing delivery."
+},
+"v_r_lab4_1": {
+"stress_errors": [],
+"word_errors": [
+"как",
+"сказать",
+"строго"
+],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "unscripted commentary at the end",
+"note": "Great whisper delivery, but added unscripted words at the end."
+},
+"v_r_lab4_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный шепот и попадание в задачу."
+},
+"v_r_suit1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный шёпот и попадание в напряжённую игровую атмосферу."
+},
+"v_r_suit1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Хорошая приглушенная подача, передает спешку и облегчение."
+},
+"v_o_lab1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Spot-on delivery, cold and mocking tone perfectly executed."
+},
+"v_o_lab1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Superb sinister, unhurried delivery fitting the brief perfectly."
+},
+"v_o_lab2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Flawless cold and unhurried delivery fitting the brief perfectly."
+},
+"v_o_lab2_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличное попадание в холодный и спокойный тон персонажа."
+},
+"v_r_suit2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great whisper, urgent and completely natural delivery."
+},
+"v_r_suit2_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent tense, hushed delivery fitting the context perfectly."
+},
+"v_r_engine_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "radio comms filter effect",
+"note": "Excellent delivery matching the tense, urgent game context."
+},
+"v_r_engine_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Natural and tense delivery that fits the prompt well."
+},
+"v_r_heavy_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great urgency and tactical shout delivery."
+},
+"v_r_flood_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great tense and urgent delivery matching the script perfectly."
+},
+"v_r_flood_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная актерская игра, убедительная паника и дыхание."
+},
+"v_r_lift_1": {
+"stress_errors": [],
+"word_errors": [
+"ох"
+],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great natural performance with an added sigh at the start."
+},
+"v_r_lift_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Good urgent whisper with clear relief."
+},
+"v_r_hit_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent frightened whisper with convincing gasps."
+},
+"v_r_hit_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing, breathless performance that perfectly fits the shaken mood."
+},
+"v_r_cabins_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный шепот, точно переданы скорбь и деловой тон."
+},
+"v_r_cabins_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Atmospheric, breathy delivery that perfectly matches the brief."
+},
+"v_r_door_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Very convincing panicked delivery with realistic gasping breathlessness."
+},
+"v_r_door_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 4,
+"artifacts": "",
+"note": "Convincing panic and fear, delivered in a breathless hushed tone."
+},
+"v_r_bow_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 3,
+"fits": 2,
+"artifacts": "",
+"note": "Too calm and quiet, missing urgency and shouting over wind."
+},
+"v_r_bow_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 3,
+"fits": 2,
+"artifacts": "",
+"note": "Spoken quietly, not shouting over wind as requested."
+},
+"v_r_boss4_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great energy, fits urgent shouting over storm perfectly."
+},
+"v_r_head_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing urgent shouting, perfectly matched to the scene."
+},
+"v_r_head_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent urgent delivery, fits battle context perfectly."
+},
+"v_r_crane_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 3,
+"artifacts": "",
+"note": "Breathless stage whisper rather than screaming over a storm, but convincingly panicked."
+},
+"v_r_crane_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing desperate delivery with good emotional intensity and native diction."
+},
+"v_r_krdead_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent performance, perfectly captures disbelief turning into tearful relief."
+},
+"v_r_krdead_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная эмоциональная игра, точное попадание в задачу."
+},
+"v_log_brig_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный тревожный шёпот, точно в задачу."
+},
+"v_log_lab_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great pedantic delivery matching a field log."
+},
+"c_ship1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 2,
+"artifacts": "breath noises",
+"note": "Delivered in an urgent whisper instead of shouting."
+},
+"c_ship2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent cold and softly mocking delivery with well-placed pauses."
+},
+"c_vera1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличное попадание в характер и эмоции, прекрасная работа с дыханием."
+},
+"c_vera2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Убедительный напряжённый шёпот, точно передан страх и срочность."
+},
+"c_vera3_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный благоговейный шёпот, точное попадание в задачу."
+},
+"c_vera4_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 3,
+"fits": 2,
+"artifacts": "",
+"note": "Stays a whisper throughout, missing the requested transition to a shout."
+},
+"c_vera4_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 3,
+"fits": 2,
+"artifacts": "",
+"note": "Remains a whisper throughout and does not turn into a shout."
+},
+"c_town1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличное попадание в характер и интонацию персонажа."
+},
+"c_town1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличное попадание в характер и интонацию."
+},
+"c_town2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "breath sound before почему",
+"note": "Atmospheric, natural whispering delivery that perfectly matches the brief."
+},
+"c_town2_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный шёпот, точно попадает в заданную интонацию."
+},
+"s_what_1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный напряженный шепот, точное попадание в задачу."
+},
+"s_what_1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная подача, полностью соответствует задаче."
+},
+"s_what_2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный напряжённый полушёпот, точное попадание в задачу."
+},
+"s_what_2_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great tense whisper, perfectly fits the required mood."
+},
+"s_what_3_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Solid tactical radio line, calm and fully natural."
+},
+"s_calm_1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный естественный полушёпот, точное попадание в задачу."
+},
+"s_calm_1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Natural sigh and delivery fitting a relieved character."
+},
+"s_calm_2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Fits the intended low and bored delivery perfectly."
+},
+"s_calm_2_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing natural delivery, perfectly matches low and bored brief."
+},
+"v_r_bow_3": {
+"stress_errors": [],
+"word_errors": [
+"сеть (pronounced as стеть)"
+],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Convincing breathy urgency, but stumbled on the word сеть."
+},
+"v_r_bow_4": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 1,
+"artifacts": "",
+"note": "Delivered as a tense whisper instead of shouting loudly."
+},
+"c_ship1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 2,
+"artifacts": "",
+"note": "Panicked whisper instead of loud screaming warning"
+},
+"c_ship1_3": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 3,
+"fits": 2,
+"artifacts": "",
+"note": "Needs actual loud panicked screaming, currently just slightly breathless speech."
+},
+"c_ship1_4": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 3,
+"fits": 2,
+"artifacts": "",
+"note": "Breathless scared whisper instead of screaming loudly."
+},
+"c_vera4_3": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 2,
+"artifacts": "",
+"note": "Delivered as a panicked whisper instead of a loud shout."
+},
+"c_vera4_4": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 2,
+"artifacts": "",
+"note": "Frightened tense whisper instead of a loud shout."
+},
+"v_log_vera_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Atmospheric, heavy, tired delivery fits the ship log perfectly."
+},
+"v_log_vera_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Atmospheric, heavy and tired delivery perfectly fitting the ship log context."
+},
+"c5_vera1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent whispered delivery, completely matches the intended stunned emotion."
+},
+"c5_vera1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Atmospheric, natural whisper capturing the stunned awe perfectly."
+},
+"c5_vera2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent whispered, urgent delivery fitting the context perfectly."
+},
+"c5_vera2_2": {
+"stress_errors": [],
+"word_errors": [
+"и"
+],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent breathless delivery, omitted conjunction 'и'"
+},
+"v_r5_sky_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing, urgent delivery fitting the context perfectly."
+},
+"v_r5_sky_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Urgent and well acted, but lacks radio processing."
+},
+"v_r5_school_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный напряженный шёпот, полностью попадает в задачу."
+},
+"v_r5_school_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный шепот, напряженная и точная актерская подача."
+},
+"c5_vera3_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great acting with convincing urgency, breath control, and worry."
+},
+"c5_vera3_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 4,
+"artifacts": "",
+"note": "Convincing natural delivery, tired and focused."
+},
+"c5_vera4_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing, tender delivery holding back tears. Matches the prompt perfectly."
+},
+"c5_vera4_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Outstanding emotional delivery, perfectly fits the required tone."
+},
+"v_r5_pole_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great cold and calm military commander delivery, fully native."
+},
+"v_r5_pole_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Cold and quiet delivery fits well, lacks actual radio processing."
+},
+"v_z_who_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 4,
+"artifacts": "",
+"note": "Great character work, though delivery is an intense whisper rather than shouting."
+},
+"v_z_who_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 3,
+"artifacts": "",
+"note": "Great character voice and relief, but threat was hushed, not shouting."
+},
+"v_z_go_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Authentic, expressive elderly character performance matching all emotional beats."
+},
+"v_z_go_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Superb character work, perfectly captured the stubborn, brave elderly cleaner."
+},
+"v_r5_storm_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great urgency and natural shouting delivery."
+},
+"v_r5_storm_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent urgent delivery matching the script perfectly."
+},
+"v_r5_zdone_1": {
+"stress_errors": [],
+"word_errors": [
+"и"
+],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Missing 'и', but delivery and emotion are spot on."
+},
+"v_r5_zdone_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent performance, perfectly captures the shift from relief to worry"
+},
+"v_p_hello_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная подача, живые эмоции и точное попадание в задачу."
+},
+"v_p_hello_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Energetic, convincing delivery matching the intended context."
+},
+"v_p_more_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great energy and natural joyful shout."
+},
+"v_p_more_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Energetic, joyful shout with convincing natural delivery."
+},
+"v_p_done_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная живая подача с облегчением и смехом."
+},
+"v_p_done_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 3,
+"artifacts": "",
+"note": "Natural delivery, but lacks loudness and audible laughing with relief."
+},
+"v_r5_heat_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Intense and urgent warning, well-acted."
+},
+"v_r5_heat_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 2,
+"fits": 1,
+"artifacts": "",
+"note": "Calm informational reading instead of an urgent shout."
+},
+"v_r5_roof_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 4,
+"artifacts": "",
+"note": "Natural tactical delivery, good pacing and tone."
+},
+"v_r5_roof_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing breathy and hurried delivery matching the context perfectly."
+},
+"v_r5_up_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Atmospheric, hushed delivery with good realization progression."
+},
+"v_r5_up_2": {
+"stress_errors": [],
+"word_errors": [
+"с"
+],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Preposition 'с' was omitted before 'будки'."
+},
+"v_r5_flip_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Brilliant delivery, perfectly captures stunned, half-laughing, terrified mood."
+},
+"v_r5_flip_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Superb delivery perfectly capturing shock, nervous laughter, and awe."
+},
+"v_r5_ice_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Lively, natural delivery fitting the companion role well."
+},
+"v_r5_ice_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Natural and clear guiding delivery."
+},
+"v_r5_berg_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great emotional delivery fitting the prompt nicely."
+},
+"v_r5_berg_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing breathless delivery, matches the required emotions well."
+},
+"v_r5_down_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great natural performance and energetic pacing."
+},
+"v_r5_down_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Energetic, lively delivery matching the prompt perfectly."
+},
+"v_d_hello_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличное попадание в образ и заданные эмоции."
+},
+"v_d_hello_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная актерская игра, дыхание и эмоции переданы точно."
+},
+"v_d_lad_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличное попадание в образ и дрожь от холода."
+},
+"v_d_lad_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing shivering whisper, fully native and matches the brief."
+},
+"v_r5_ldone_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная эмоциональная игра со слезами облегчения."
+},
+"v_r5_ldone_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing joyful crying performance, completely natural."
+},
+"c5_obs_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличное попадание в характер и задачу, пугающе вежливый тон."
+},
+"c5_obs_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 4,
+"artifacts": "",
+"note": "Great sarcastic delivery, though lacks loudspeaker audio processing."
+},
+"v_r5_heli2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 2,
+"fits": 1,
+"artifacts": "",
+"note": "Calm neutral reading, no shouting or urgency at all."
+},
+"v_r5_heli2_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent urgent delivery and authentic shout for combat scenario."
+},
+"v_r5_pod_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная эмоциональная подача, полное соответствие задаче."
+},
+"v_r5_pod_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great energy, convincing combat shout."
+},
+"v_r5_shield_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 3,
+"artifacts": "",
+"note": "Delivered as a tense whisper instead of shouting, but acting is great."
+},
+"v_r5_shield_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная игра, эмоции и идея переданы превосходно."
+},
+"v_r5_rotor_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing urgent delivery, fits the scene perfectly."
+},
+"v_r5_rotor_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 3,
+"fits": 2,
+"artifacts": "",
+"note": "Lacks shouting projection and true urgency for a helicopter scene."
+},
+"v_r5_dead_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Прекрасное исполнение, точное попадание в настроение сцены."
+},
+"v_r5_dead_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Atmospheric, exhausted, and perfectly whispered delivery."
+},
+"c5_sedov_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Superb performance, perfectly captures the dying, exhausted delivery."
+},
+"c5_sedov_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличное попадание в характер и физическое состояние персонажа."
+},
+"c5_vera9_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing whispering and shocked reaction."
+},
+"c5_vera9_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great whisper delivery, conveys shock naturally."
+},
+"v_log_town_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent deadpan delivery, fits the character and mood perfectly."
+},
+"v_log_town_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличное попадание в образ и интонацию усталого рапорта."
+},
+"v_log_kid_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Wonderfully performed, captures the warmth and quiet wonder perfectly"
+},
+"v_log_kid_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Wonderful performance, exactly matches the warm, reflective teacher delivery."
+},
+"v_log_sub_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Atmospheric and perfectly matched delivery."
+},
+"v_log_sub_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная атмосферная работа, полное попадание в образ и интонацию."
+},
+"c6_choice_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная работа, точное попадание в характер и усталую интонацию."
+},
+"c6_choice_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная органика и полное попадание в задачу."
+},
+"c6_fall_1": {
+"stress_errors": [],
+"word_errors": [
+"Лёша"
+],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная актерская игра шепотом, но вместо «Лёша» произнесено «Лёш»."
+},
+"c6_fall_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный убедительный шёпот и точное попадание в задачу."
+},
+"c6_go1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Atmospheric, deep, and convincing delivery fitting the calm and final tone."
+},
+"c6_go1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Calm and final, a bit solemn rather than warm, but solid."
+},
+"c6_go2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing emotional performance with authentic sobs and crying relief."
+},
+"c6_go2_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Превосходная эмоциональная игра, искренние слёзы облегчения."
+},
+"c6_go3_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Atmospheric, natural, thoughtful read perfectly matching the prompt."
+},
+"c6_go3_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Atmospheric, tender, and beautifully delivered reading."
+},
+"c6_meet1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Atmospheric delivery perfectly matching the tired confession mood."
+},
+"c6_meet1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent whispered confession, perfectly fits the brief."
+},
+"c6_meet2_1": {
+"stress_errors": [],
+"word_errors": [
+"устал instead of встал"
+],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Said устал instead of встал; acting fits delivery well."
+},
+"c6_meet2_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great acting capturing exhaustion, bitterness, and the final desperate warning."
+},
+"c6_sedov0_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 4,
+"artifacts": "",
+"note": "Great performance and effortful breath; lacks echoing distance in acoustics."
+},
+"c6_sedov0_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 4,
+"artifacts": "",
+"note": "Отличная органика слабого старика, но нет эха и дистанции."
+},
+"c6_stay1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Perfect execution of the deeply moved, whispered delivery."
+},
+"c6_stay1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличное попадание в трогательный приглушенный шепот."
+},
+"c6_stay2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing transition from breathless relief to panic."
+},
+"c6_stay2_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great emotional transition from relief to panic."
+},
+"c6_stay3_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent quiet and heavy atmosphere, completely natural delivery."
+},
+"c6_stay4_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Beautiful delivery, fits the tender and sad, hopeful tone perfectly."
+},
+"c6_stay4_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great delivery, fits the calm, tender, and sad tone perfectly."
+},
+"c6_vera0_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Very convincing quiet, tender delivery with subtle fear."
+},
+"c6_vera0_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great whisper acting with convincing emotion and fear suppression."
+},
+"v_log_door_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Superb acting, captures exhaustion and the quiet smile perfectly."
+},
+"v_log_door_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Atmospheric and exhausted delivery matching the intended mood perfectly."
+},
+"v_log_tech_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличное попадание в образ и задачу, атмосферный шёпот."
+},
+"v_r6_flip_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Clear, robotic delivery matching the prompt perfectly."
+},
+"v_r6_flip_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Fits the computer voice characterization perfectly."
+},
+"v_r6_lab_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Atmospheric and quiet delivery matching the prompt perfectly."
+},
+"v_r6_lab_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great atmospheric, quiet and melancholic performance."
+},
+"v_r6_lost_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная чувственная и надрывная игра, точное попадание."
+},
+"v_r6_lost_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Очень искреннее, точное и трогательное исполнение."
+},
+"v_r6_s1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Convincing desperate and strained delivery matching the context well."
+},
+"v_r6_s1_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Good strained desperation, though more panting/whispered than full scream."
+},
+"v_r6_s2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Great desperate delivery and high energy shouting."
+},
+"v_r6_s2_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing desperate warning shout with good strain in the voice."
+},
+"v_r6_s3_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Convincing breathless and strained delivery matching all prompts."
+},
+"v_r6_s3_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная передача боли и одышки, точное попадание в задачу."
+},
+"v_r6_same_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный шёпот, точное попадание в характер сцены."
+},
+"v_r6_same_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличный шёпот и точное попадание в характер сцены."
+},
+"v_r6_start_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Natural and clear delivery, matches the listening situation well."
+},
+"v_r6_start_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Good intimate, attentive delivery with soft tone."
+},
+"v_r6_vein1_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная работа, точное попадание в характер и контекст."
+},
+"v_r6_vein1_2": {
+"stress_errors": [],
+"word_errors": [
+"одна -> да"
+],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Сказал «Да» вместо «Одна», но сыграно превосходно."
+},
+"v_r6_vein2_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная актерская игра и точное попадание в задачу."
+},
+"v_r6_vein2_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent breathless and urgent delivery, fully native."
+},
+"v_r6_vein3_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent solemn acting, perfectly captures the grave and resigned mood."
+},
+"v_r6_vein3_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Superb cinematic delivery fitting the grave and resigned mood."
+},
+"v_r6_veins_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная игра, точное попадание в характер и состояние боли."
+},
+"v_r6_veins_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Excellent breathless, strained delivery matching the scene."
+},
+"v_r6_weak_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 3,
+"artifacts": "",
+"note": "Very convincing scared delivery, but breathless whisper rather than shouting."
+},
+"v_r6_weak_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 4,
+"fits": 4,
+"artifacts": "",
+"note": "Scared and urgent, though closer to a loud whisper than a shout."
+},
+"v_r6_well_1": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Прекрасное попадание в образ и интонацию."
+},
+"v_r6_well_2": {
+"stress_errors": [],
+"word_errors": [],
+"foreign_accent": 0,
+"acting": 5,
+"fits": 5,
+"artifacts": "",
+"note": "Отличная подача, точно передана мягкая профессорская интонация."
+}
+}

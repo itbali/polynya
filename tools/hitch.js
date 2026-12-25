@@ -1,0 +1,7 @@
+// счётчики рывков: компиляция шейдеров, звуковые буферы, длинные кадры
+(()=>{const E=window.EV=[];const now=()=>performance.now();const add=(k,d)=>E.push([Math.round(now()),k,d]);
+const G=WebGL2RenderingContext.prototype;for(const n of['compileShader','linkProgram']){const o=G[n];G[n]=function(...a){const t=now();const r=o.apply(this,a);add(n,+(now()-t).toFixed(1));return r}}
+for(const n of['getProgramParameter','getShaderParameter']){const o=G[n];G[n]=function(...a){const t=now();const r=o.apply(this,a);const d=now()-t;if(d>2)add(n,+d.toFixed(1));return r}}
+const B=(window.BaseAudioContext||AudioContext).prototype,cb=B.createBuffer;B.createBuffer=function(c,l,r){add('audioBuffer',+(l/r).toFixed(1));return cb.call(this,c,l,r)};
+let p=0;const f=t=>{if(p&&t-p>34)add('FRAME',Math.round(t-p));p=t;requestAnimationFrame(f)};requestAnimationFrame(f);
+window.HITCH=()=>{const t0=window.T0||0;const e=E.filter(x=>x[0]>=t0);const fr=e.filter(x=>x[1]=='FRAME');const out=fr.map(x=>{const near=e.filter(y=>y[1]!='FRAME'&&y[0]>x[0]-x[2]-25&&y[0]<=x[0]+25);const c={};near.forEach(y=>c[y[1]]=(c[y[1]]||0)+1);const au=near.filter(y=>y[1]=='audioBuffer').map(y=>y[2]);return [x[0]-t0,x[2],c,au]});const cnt={};e.forEach(y=>cnt[y[1]]=(cnt[y[1]]||0)+1);return JSON.stringify({cnt,out})}})()

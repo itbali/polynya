@@ -1,0 +1,12 @@
+{
+ "caption": "vast dried alien ocean floor, ethereal wordless choir pads, distant whale-like calls, slow glass harmonics, warm deep sub bass swells, wonder and dread, enormous space, slow evolving, no drums, cinematic sci-fi game soundtrack, instrumental",
+ "sec": 120.0,
+ "seed": 21,
+ "bpm": 103,
+ "key": "F minor",
+ "dit": "acestep-v15-turbo",
+ "lm": "acestep-5Hz-lm-1.7B",
+ "load_s": 116.9,
+ "gen_s": 153.3,
+ "model": "ACE-Step 1.5 (MIT)"
+}

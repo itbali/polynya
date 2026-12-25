@@ -1,0 +1,48 @@
+[
+ {
+  "caption": "quiet tense infiltration aboard an old steel icebreaker, muted analog bass pulse, distant metallic creaks and hull groans, sparse detuned piano notes, soft ticking percussion, held breath, 90s sci-fi shooter soundtrack, instrumental",
+  "sec": 100,
+  "seed": 31,
+  "out": "work/music/stealth.flac",
+  "bpm": 84
+ },
+ {
+  "caption": "colossal sea monster battle on a frozen ship deck at night, thunderous taiko and industrial drums, low brass stabs, grinding distorted synth bass, dissonant string runs, aurora choir, relentless and epic, sci-fi shooter boss music, instrumental",
+  "sec": 120,
+  "seed": 32,
+  "out": "work/music/kraken.flac",
+  "bpm": 146
+ },
+ {
+  "caption": "abandoned northern soviet town under a hanging ocean, lonely felt piano, warm tape-worn analog synth pads, slow music box, distant wind, tender sadness and wonder, no drums, cinematic sci-fi game soundtrack, instrumental",
+  "sec": 120,
+  "seed": 33,
+  "out": "work/music/town.flac"
+ },
+ {
+  "caption": "gravity turns upside down, floating between sky and sea, shimmering glass arpeggios, reversed piano, swelling warm synth pads, airy wordless voice, gentle weightless pulse, awe, sci-fi game soundtrack, instrumental",
+  "sec": 100,
+  "seed": 34,
+  "out": "work/music/flip.flac",
+  "bpm": 96
+ },
+ {
+  "caption": "final confrontation with a friend fused with living crystal, slow heavy orchestral hybrid, tolling low bells, mournful cello theme over pounding drums and distorted synth bass, tragic and majestic, sci-fi shooter final boss, instrumental",
+  "sec": 130,
+  "seed": 35,
+  "out": "work/music/keeper.flac",
+  "bpm": 118
+ },
+ {
+  "caption": "quiet ending, dawn over a snowy town after a long night, simple hopeful piano melody, soft strings, warm analog pads, relief and gratitude, no drums, cinematic, instrumental",
+  "sec": 90,
+  "seed": 36,
+  "out": "work/music/home.flac"
+ },
+ {
+  "caption": "bittersweet ending, a man stays behind on the other side to hold the door, solitary cello and distant choir, glass harmonics, slow warm bass swells, sacrifice and peace, no drums, cinematic, instrumental",
+  "sec": 90,
+  "seed": 37,
+  "out": "work/music/stay.flac"
+ }
+]

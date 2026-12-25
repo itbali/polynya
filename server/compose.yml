@@ -1,0 +1,31 @@
+# «Полынья»: статический сайт за общим Traefik (Dokploy). Выкладка — tools/publish.sh с Mac.
+name: polynya
+services:
+  web:
+    image: caddy:2-alpine
+    user: "1000:1000"
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    cap_add: [NET_BIND_SERVICE]
+    tmpfs: ["/data:uid=1000,gid=1000", "/config:uid=1000,gid=1000", /tmp]
+    mem_limit: 512m
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./site:/site:ro
+    networks: [dokploy-network]
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=dokploy-network
+      - traefik.http.routers.polynya-web.rule=Host(`polynya.dyuzhev.dev`)
+      - traefik.http.routers.polynya-web.entrypoints=web
+      - traefik.http.routers.polynya-web.middlewares=redirect-to-https@file
+      - traefik.http.routers.polynya-web.service=polynya
+      - traefik.http.routers.polynya.rule=Host(`polynya.dyuzhev.dev`)
+      - traefik.http.routers.polynya.entrypoints=websecure
+      - traefik.http.routers.polynya.tls.certresolver=letsencrypt
+      - traefik.http.routers.polynya.service=polynya
+      - traefik.http.services.polynya.loadbalancer.server.port=8080
+networks:
+  dokploy-network:
+    external: true

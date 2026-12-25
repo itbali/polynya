@@ -1,0 +1,12 @@
+{
+ "caption": "mysterious cinematic main theme, cold arctic wind mood, slow pulsing analog synth, lonely piano motif, deep drones, sci-fi mystery, 90s PC game menu music, instrumental",
+ "sec": 110.0,
+ "seed": 15,
+ "bpm": 111,
+ "key": "B♭ major",
+ "dit": "acestep-v15-turbo",
+ "lm": "acestep-5Hz-lm-1.7B",
+ "load_s": 193.5,
+ "gen_s": 240.9,
+ "model": "ACE-Step 1.5 (MIT)"
+}

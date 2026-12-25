@@ -1,0 +1,51 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Сцена</title><style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#05080c;color:#dfe9f1;font:18px/1.45 -apple-system,system-ui,sans-serif;overflow:hidden}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#05080c}iframe.pre{opacity:0;pointer-events:none;z-index:-1}
+#cur{position:fixed;inset:0;z-index:5;display:none;place-content:center;text-align:center;cursor:pointer;background:#05080c}#cur.ready{background:rgba(5,8,12,.55)}
+#cur b{display:block;font-size:44px;font-weight:700;margin-bottom:8px}#cur span{color:#b9c9d6;font-size:22px}
+#set{position:fixed;inset:0;z-index:9;background:#05080c;display:flex;align-items:center;justify-content:center;gap:64px;padding:32px}
+#set h1{font-size:40px;line-height:1.1;margin:0 0 14px}#set ol{margin:0 0 24px;padding-left:24px;max-width:34em}#set li{margin:0 0 8px}
+#one{max-width:34em;margin:0 0 22px;padding:12px 16px;background:#3a2a06;color:#ffd98a}
+button{font:600 22px/1 -apple-system,system-ui,sans-serif;padding:18px 26px;border:0;background:#ffc14d;color:#1a1200;cursor:pointer}button:focus-visible{outline:3px solid #fff}
+#ph{text-align:center;max-width:270px;font-size:16px;color:#b9c9d6}#ph img{width:240px;height:240px;image-rendering:pixelated;background:#fff;padding:10px;display:block;margin:0 auto 10px}#ph code{font-size:12px;word-break:break-all;color:#8fa3b3}
+</style></head><body>
+<div id="cur"><div><b></b><span></span></div></div>
+<div id="set"><div><h1>Это сцена. Её и записываем</h1><ol><li>Перетащи это окно на экран, который пишет Screen Studio.</li><li>Окно с текстом поставь ближе к камере, на другой экран. Или открой текст на телефоне.</li><li>В Screen Studio включи системный звук: так звук игры ляжет отдельной дорожкой.</li><li>Нажми кнопку ниже, начни запись, потом нажми Tab.</li></ol><p id="one" hidden>Сейчас подключён один экран: окно с текстом попадёт в запись. Подключи монитор или открой текст на телефоне.</p><button id="go">На весь экран</button></div>
+<div id="ph"><img src="/qr.png" alt="Код для телефона">Текст на телефоне. Он должен быть в той же сети, автоблокировку экрана отключи.<br><code>__PHONE__</code></div></div>
+<script>
+const T='/t/__KEY__',$=s=>document.querySelector(s),mute=new URLSearchParams(location.search).has('mute');let beats=[],V=null,cur=null,pre=null,rev=0;
+const cmd=c=>fetch(T+'/cmd',{method:'POST',body:JSON.stringify(c)}),game=u=>!!u&&u.startsWith('/snapshots/');
+if(!'__PHONE__')$('#ph').remove();
+const scr=()=>{const o=$('#one');if(o)o.hidden=screen.isExtended!==false};scr();screen.addEventListener?.('change',scr);
+$('#go').onclick=async()=>{$('#set').remove();try{await document.documentElement.requestFullscreen();await navigator.keyboard?.lock?.(['Escape'])}catch{}}; // Esc остаётся игре: пауза, а не выход из полного экрана
+const curtain=(a,b,ready)=>{const c=$('#cur');c.style.display=a?'grid':'none';c.className=ready?'ready':'';if(a){c.querySelector('b').textContent=a;c.querySelector('span').textContent=b||''}};
+const tell=s=>cmd({c:'stage',s,url:cur?cur.url:''});
+// клавиши ведущего: ловим раньше игры, сама игра их не использует
+function keys(e){if(e.metaKey||e.ctrlKey||e.altKey)return;const k=e.code,rdy=cur&&cur.s==='ready';let a=null;
+ if(rdy&&['Tab','Space','Enter','ArrowRight','PageDown'].includes(k))a=launch;else if(['Tab','ArrowRight','PageDown'].includes(k))a=()=>cmd({c:'next'});
+ else if(['ArrowLeft','PageUp','Backquote'].includes(k))a=()=>cmd({c:'back'});else if(k==='ArrowUp')a=()=>cmd({c:'good'});else if(k==='ArrowDown')a=()=>cmd({c:'bad'});else if(k==='Digit0')a=()=>cmd({c:'restart'});
+ if(a){e.preventDefault();e.stopImmediatePropagation();if(!e.repeat)a()}}
+addEventListener('keydown',keys,true);
+function make(url,key){const o={url,key,s:'loading'},f=document.createElement('iframe'),path=url.split('#')[0];o.f=f;f.allow='autoplay; fullscreen; pointer-lock; keyboard-lock';
+ f.src=path+(game(url)?(path.includes('?')?'&':'?')+'go=1'+(mute?'&mute=1':''):'');f.onload=()=>{f.contentWindow.addEventListener('keydown',keys,true);if(!game(url)){o.s='live';if(o===cur){seek(o);show()}}};document.body.append(f);return o}
+const drop=o=>{if(o)o.f.remove()};
+function seek(o){const a=decodeURIComponent(o.url.split('#~')[1]||'');if(!a)return;const d=o.f.contentDocument;let e=a[0]==='.'?d.querySelector(a):[...d.querySelectorAll('h2,code')].find(x=>x.textContent.trim()===a);
+ if(!e)return;if(e.tagName==='CODE')e=e.closest('.r');o.f.contentWindow.scrollTo({top:e.getBoundingClientRect().top+o.f.contentWindow.scrollY-(e.tagName==='H2'?40:170),behavior:'smooth'})}
+function show(){if(!cur)curtain('');else if(cur.s==='loading')curtain('Загружаю сцену','Можно прочитать текст про себя');else if(cur.s==='ready'){curtain('Клик — и поехали','Игра стоит на паузе',true);focus()}else{curtain('');cur.f.contentWindow.focus()}tell(cur?cur.s:'off');ahead()}
+function launch(){if(!cur||cur.s!=='ready')return;cur.s='live';cur.f.focus();cur.f.contentWindow.GATE.go();show()}
+$('#cur').onclick=launch;
+addEventListener('message',e=>{if(e.data&&e.data.gate==='ready')for(const o of[cur,pre])if(o&&o.f.contentWindow===e.source){o.s='ready';if(o===cur)show()}});
+// следующую игру грузим заранее, только когда на сцене не идёт живая игра: загрузка подвесила бы её
+function ahead(){if(!V||cur&&game(cur.url)||pre)return;for(let i=V.i+1;i<Math.min(beats.length,V.i+9);i++)if(game(beats[i].stage)){pre=make(beats[i].stage,beats[i].stage+'|'+V.n);pre.f.className='pre';return}}
+function apply(){const u=beats[V.i]&&V.t0?beats[V.i].stage:null,k=u?(game(u)?u:u.split('#')[0])+'|'+V.n:null;
+ if(cur&&cur.key===k){if(cur.url!==u){cur.url=u;if(cur.s==='live')seek(cur);tell(cur.s)}return}
+ if(!cur&&!k){ahead();return}
+ const old=cur;cur=null;if(k&&pre&&pre.url===u){cur=pre;cur.key=k;pre=null;cur.f.className=''}else if(pre&&game(u)){drop(pre);pre=null}
+ drop(old);if(k&&!cur)cur=make(u,k);show()}
+async function sync(v){if(v.rev!==rev){beats=await(await fetch(T+'/beats')).json();rev=v.rev}V=v;apply()}
+let chain=Promise.resolve();new EventSource(T+'/events').onmessage=e=>{const v=JSON.parse(e.data);chain=chain.then(()=>sync(v)).catch(console.error)};
+// лёгкая сложность по умолчанию: игра читает настройки из этой базы браузера
+(()=>{const q=indexedDB.open('/userfs',21);q.onupgradeneeded=()=>{const d=q.result;if(!d.objectStoreNames.contains('FILE_DATA'))d.createObjectStore('FILE_DATA').createIndex('timestamp','timestamp',{unique:false})};
+q.onsuccess=()=>{const d=q.result,s=d.transaction('FILE_DATA','readwrite').objectStore('FILE_DATA'),r='/userfs/godot',ff=[r,r+'/app_userdata',r+'/app_userdata/ПОЛЫНЬЯ'],cfg=ff[2]+'/cfg.ini',g=s.get(cfg);
+g.onsuccess=()=>{if(g.result)return;const t=new Date;for(const p of ff)s.put({timestamp:t,mode:16877},p);s.put({timestamp:t,mode:33206,contents:new TextEncoder().encode('[o]\n\nsens=1.0\nvol=0.8\nquality=2\ndiff=0\n')},cfg)};s.transaction.oncomplete=()=>d.close()}})();
+</script></body></html>

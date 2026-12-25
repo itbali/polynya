@@ -1,0 +1,42 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Суфлёр</title><style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;height:100%}
+body{background:#000;color:#fff;font:17px/1.4 -apple-system,system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden;padding:max(10px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
+#top{display:flex;gap:14px;align-items:center;color:#a9b4be;font-size:16px;white-space:nowrap}#top select{font:inherit;color:#dfe6ec;background:#15191d;border:0;padding:8px 10px;min-width:0;flex:0 1 26em;text-overflow:ellipsis}#clk{margin-left:auto;font-variant-numeric:tabular-nums}
+#line{display:flex;gap:10px;align-items:center;min-height:44px;margin:8px 0 2px;font-size:19px;font-weight:600}
+.chip{padding:5px 12px;background:#1c2227;color:#dfe6ec}.chip.cam{background:#e3101b;color:#fff}.chip.you{background:#1f8f4e;color:#fff}.chip.play{background:#ffc14d;color:#1a1200}.chip.hush{background:#3b82f6;color:#fff}.chip.take{background:#fff;color:#000}.chip.click{background:#ffc14d;color:#1a1200;animation:p 1s infinite alternate}@keyframes p{to{opacity:.55}}
+#box{flex:1;min-height:0;overflow:hidden}#say{font-weight:600;line-height:1.28;max-width:15em;margin:0 auto;transition:opacity .15s;text-wrap:pretty}#say b{color:#ffd166;font-weight:700}#say i{display:block;font-style:normal;font-size:.62em;line-height:1.35;color:#5fd694;margin:.5em 0}#say.dim{opacity:.5}#say.other{font-weight:500;color:#dfe6ec;max-width:20em}#say.other::first-letter{text-transform:uppercase}
+#bar{height:4px;background:#1c2227;margin:10px 0}#bar i{display:block;height:100%;width:0;background:#7d8a95}
+#next{color:#8b98a3;font-size:20px;line-height:1.35;height:4.1em;overflow:hidden;max-width:60em}
+#btn{display:flex;gap:10px;margin-top:8px}button{font:600 18px/1.1 -apple-system,system-ui,sans-serif;border:0;background:#1c2227;color:#dfe6ec;padding:16px 14px;flex:1;cursor:pointer;touch-action:manipulation}button kbd{font:500 13px/1 -apple-system,system-ui,sans-serif;display:block;color:#a3b0ba;margin-top:6px}#fwd{flex:2.4;background:#fff;color:#000}#fwd kbd{color:#444}button:focus-visible{outline:3px solid #ffc14d}
+@media(max-width:700px){#top{font-size:14px;gap:8px}#next{font-size:16px;height:2.8em}#line{font-size:16px;flex-wrap:wrap}button{padding:14px 6px;font-size:15px}button kbd{display:none}}
+</style></head><body>
+<div id="top"><select id="sec" aria-label="Раздел"></select><span id="num"></span><span id="clk"></span></div><div id="line"></div>
+<div id="box"><div id="say"></div></div><div id="bar"><i></i></div><div id="next"></div>
+<div id="btn"><button id="back">Дубль<kbd>← или Ё</kbd></button><button id="rs">Сцену заново<kbd>0</kbd></button><button id="bad">Брак<kbd>↓</kbd></button><button id="good">Удачно<kbd>↑</kbd></button><button id="fwd">Дальше<kbd>Tab или →</kbd></button></div>
+<script>
+const T=location.pathname.replace(/\/$/,''),$=s=>document.querySelector(s);let beats=[],V=null,rev=0,skew=0,live=0,flash='',ft=0;
+const cmd=c=>fetch(T+'/cmd',{method:'POST',body:JSON.stringify(c)}).catch(()=>{}),esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const md=s=>esc(s).replace(/\*\*\[(?:ТЫ: )?(.+?)\]\*\*/g,'<i>$1</i>').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/`(.+?)`/g,'$1');
+const say=(t,ms=1400)=>{flash=t;ft=Date.now()+ms;line()};
+$('#fwd').onclick=()=>cmd({c:'next'});$('#back').onclick=()=>cmd({c:'back'});$('#rs').onclick=()=>cmd({c:'restart'});$('#good').onclick=()=>{cmd({c:'good'});say('Отметил: удачно')};$('#bad').onclick=()=>{cmd({c:'bad'});say('Отметил: брак')};
+$('#sec').onchange=e=>{cmd({c:'goto',i:+e.target.value});e.target.blur()};
+addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const m={Tab:'fwd',ArrowRight:'fwd',PageDown:'fwd',Space:'fwd',Enter:'fwd',ArrowLeft:'back',PageUp:'back',Backquote:'back',ArrowUp:'good',ArrowDown:'bad',Digit0:'rs'}[e.code];if(m){e.preventDefault();if(!e.repeat)$('#'+m).click()}});
+const B=()=>beats[V.i],fresh=()=>!!B().stage&&(V.stage.url!==B().stage||V.stage.s!=='live'); // текст ждёт, пока сцена не запущена
+const KIND={you:['you','Своими словами'],play:['play','Играй'],hush:['hush','Молчи']};
+function line(){if(!V||!beats.length)return;const b=B(),c=[];
+ if(!V.t0)c.push(['','Начни запись, потом нажми «Дальше»']);
+ else if(fresh())c.push(V.stage.url===b.stage&&V.stage.s==='ready'?['click','Кликни по сцене']:['','Сцена грузится, прочитай пока про себя']);
+ if(b.cam==='full')c.push(['cam','В камеру']);if(KIND[b.kind])c.push([KIND[b.kind][0],KIND[b.kind][1]+(b.t?' · '+b.t+' с':'')]);
+ if(V.take>1)c.push(['take','Дубль '+V.take]);if(b.hint&&(fresh()||!V.i||beats[V.i-1].stage!==b.stage))c.push(['',b.hint]);if(Date.now()<ft)c.push(['take',flash]);
+ $('#line').innerHTML=c.map(x=>`<span class="chip ${x[0]}">${esc(x[1])}</span>`).join('');$('#say').classList.toggle('dim',!V.t0||fresh())}
+function fit(){const s=$('#say'),h=$('#box').clientHeight;let lo=18,hi=B()&&B().kind==='say'?68:46;while(hi-lo>1){const m=(lo+hi)>>1;s.style.fontSize=m+'px';s.scrollHeight<=h&&s.scrollWidth<=$('#box').clientWidth?lo=m:hi=m}s.style.fontSize=lo+'px'}
+function draw(){const b=B(),n=beats[V.i+1];$('#say').innerHTML=md(b.text);$('#say').className=b.kind==='say'?'':'other';$('#num').textContent=`${V.i+1} из ${beats.length}`;
+ $('#next').innerHTML=n?(n.stage&&n.stage!==b.stage?`Дальше сцена: ${esc(n.hint||'')}. `:'Дальше: ')+(KIND[n.kind]?KIND[n.kind][1].toLowerCase()+' — ':'')+esc(n.text.replace(/\*\*/g,'')):'Это последний шаг. Останови запись.';
+ const o=[...$('#sec').options].filter(x=>+x.value<=V.i).pop();if(o)$('#sec').value=o.value;line();fit()}
+async function sync(v){if(v.rev!==rev){beats=await(await fetch(T+'/beats')).json();rev=v.rev;let p='';$('#sec').innerHTML=beats.filter(b=>b.sec!==p&&(p=b.sec)).map(b=>`<option value="${b.i}">${esc(b.sec)}</option>`).join('')}
+ const was=V;V=v;skew=Date.now()-v.now;if(was&&(was.i!==v.i||was.take!==v.take||was.t0!==v.t0))live=0;const l=!fresh();if(l&&!live)live=Date.now();if(!l)live=0;draw()}
+const mm=s=>`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+setInterval(()=>{if(!V||!beats.length)return;$('#clk').textContent=V.t0?mm((Date.now()-skew-V.t0)/1000):'0:00';const b=B(),p=V.t0&&live&&b.t?Math.min(1,(Date.now()-live)/1000/b.t):0;$('#bar i').style.width=p*100+'%';if(flash&&Date.now()>ft){flash='';line()}},200);
+addEventListener('resize',()=>V&&beats.length&&fit());
+let chain=Promise.resolve(),es=new EventSource(T+'/events');es.onmessage=e=>{const v=JSON.parse(e.data);chain=chain.then(()=>sync(v)).catch(console.error)};es.onerror=()=>{$('#line').innerHTML='<span class="chip click">Нет связи с компьютером</span>'};
+</script></body></html>

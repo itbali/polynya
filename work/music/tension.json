@@ -1,0 +1,12 @@
+{
+ "caption": "horror tension build-up, deep braams, dissonant strings, heartbeat drum, alien presence awakening, cinematic trailer, instrumental",
+ "sec": 45.0,
+ "seed": 18,
+ "bpm": 120,
+ "key": "E minor",
+ "dit": "acestep-v15-turbo",
+ "lm": "acestep-5Hz-lm-1.7B",
+ "load_s": 193.5,
+ "gen_s": 271.0,
+ "model": "ACE-Step 1.5 (MIT)"
+}

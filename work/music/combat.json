@@ -1,0 +1,12 @@
+{
+ "caption": "aggressive industrial electronic combat music, distorted bass, breakbeat drums, gritty analog synth arpeggio, 90s sci-fi shooter soundtrack, relentless, dark, tense, instrumental",
+ "sec": 100.0,
+ "seed": 12,
+ "bpm": 132,
+ "key": "C major",
+ "dit": "acestep-v15-turbo",
+ "lm": "acestep-5Hz-lm-1.7B",
+ "load_s": 193.5,
+ "gen_s": 257.4,
+ "model": "ACE-Step 1.5 (MIT)"
+}

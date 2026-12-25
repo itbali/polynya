@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+<title>$GODOT_PROJECT_NAME</title>
+<style>
+@font-face{font-family:R;src:url(data:font/ttf;base64,@@F1@@)}
+@font-face{font-family:E;src:url(data:font/ttf;base64,@@F2@@);font-weight:100 900}
+html,body{margin:0;height:100%;background:#030608;overflow:hidden;touch-action:none;color:#dfeef5;font-family:E,sans-serif}
+#canvas{display:block;outline:none}
+#st{position:fixed;inset:0;overflow:hidden;z-index:5;transition:opacity 1.1s ease;background:#030608;cursor:default;user-select:none}
+#st.out{opacity:0;pointer-events:none}
+#art{position:absolute;inset:-3%;background:url(data:image/jpeg;base64,@@ART@@) center/cover;animation:z 40s ease-in-out infinite alternate;will-change:transform}
+@keyframes z{from{transform:scale(1.02) translate(.6%,.4%)}to{transform:scale(1.09) translate(-1%,-.8%)}}
+#vig{position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,5,8,.86) 0%,rgba(2,5,8,.5) 32%,rgba(2,5,8,0) 62%),linear-gradient(0deg,rgba(2,5,8,.8) 0%,rgba(2,5,8,0) 34%)}
+#ui{position:absolute;left:6.2vw;bottom:9vh;width:min(560px,80vw)}
+h1{font:400 clamp(46px,7.4vw,112px)/.95 R,sans-serif;letter-spacing:.035em;margin:0;text-shadow:0 0 44px rgba(70,205,235,.42),0 3px 0 rgba(0,0,0,.45)}
+#sub{font-size:clamp(13px,1.15vw,17px);letter-spacing:.2em;color:#8fd8e8;margin:14px 0 40px;text-transform:uppercase}
+#bar{height:3px;background:rgba(255,255,255,.16);overflow:hidden}
+#fill{height:100%;width:0;background:linear-gradient(90deg,#2fb3cf,#d6fbff);box-shadow:0 0 16px #46cdeb;transition:width .25s linear}
+#row{display:flex;justify-content:space-between;font-size:13px;letter-spacing:.06em;color:#a8c0cb;margin-top:11px;font-variant-numeric:tabular-nums}
+#tip{margin-top:26px;min-height:44px;font-size:15px;line-height:1.5;color:#c4d6de;max-width:470px;transition:opacity .5s}
+#go{display:none;margin-top:6px;font:400 19px/1 R,sans-serif;letter-spacing:.12em;color:#031016;background:#8fe9fb;border:0;padding:19px 34px 18px;cursor:pointer;animation:p 1.8s ease-in-out infinite;clip-path:polygon(0 0,100% 0,100% 68%,95% 100%,0 100%)}
+#go:hover{background:#fff}
+@keyframes p{50%{background:#c9f6ff}}
+#err{display:none;background:rgba(60,14,16,.86);border-left:3px solid #ff6a5c;padding:16px 18px;font-size:15px;line-height:1.5;white-space:pre-wrap;margin-top:18px}
+</style>
+$GODOT_HEAD_INCLUDE
+</head>
+<body>
+<canvas id="canvas" tabindex="0">Браузер не поддерживает canvas.</canvas>
+<noscript>Для игры нужен JavaScript.</noscript>
+<div id="st"><div id="art"></div><div id="vig"></div><div id="ui"><h1>ПОЛЫНЬЯ</h1><div id="sub">78° с. ш. · подлёдная станция</div><div id="ld"><div id="bar"><div id="fill"></div></div><div id="row"><span id="what">Загрузка станции</span><span id="num"></span></div><div id="tip"></div></div><button id="go">СПУСТИТЬСЯ НА СТАНЦИЮ</button><div id="err"></div></div></div>
+<script src="$GODOT_URL"></script>
+<script>
+const GODOT_CONFIG=$GODOT_CONFIG;const GODOT_THREADS_ENABLED=$GODOT_THREADS_ENABLED;const engine=new Engine(GODOT_CONFIG);
+(function(){
+const $=id=>document.getElementById(id),st=$('st'),q=new URLSearchParams(location.search);
+const tips=['Лучше играть в наушниках: врагов слышно раньше, чем видно.','G — бросить гранату, 6 — достать мину. Мину удобно ставить в проёме заранее: она ждёт, пока кто-нибудь подойдёт.','«Ольха» бьёт цепной молнией, а с зажатой правой кнопкой копит шаровой разряд.','Дробовик «Кедр» на правой кнопке стреляет дуплетом.','Монтировка не тратит патроны и разбивает ящики.','Бочки в машинном зале лучше обходить стороной. Или подождать, пока их не обойдут враги.','Скорость спасает: крупные твари бьют волной по прямой.'];
+let ti=Math.floor(Math.random()*tips.length);const tip=()=>{$('tip').style.opacity=0;setTimeout(()=>{$('tip').textContent=tips[ti++%tips.length];$('tip').style.opacity=1},450)};tip();const tt=setInterval(tip,6500);
+const fail=e=>{$('ld').style.display='none';$('go').style.display='none';$('err').style.display='block';$('err').textContent=(e&&e.message||e||'Неизвестная ошибка')+'';};
+const mb=v=>(v/1048576).toFixed(0);
+if(location.protocol==='file:'){fail('Игру нельзя открыть двойным щелчком по файлу: браузер не даст ей загрузить данные.\nЗапусти play.command в папке проекта — он откроет игру сам.');return}
+const miss=Engine.getMissingFeatures({threads:GODOT_THREADS_ENABLED});if(miss.length){fail('Браузеру не хватает возможностей:\n'+miss.join('\n'));return}
+// новые главы лежат во втором пакете: он докачивается, пока идёт игра, и попадает к движку под экраном загрузки главы
+let actsBuf=null;window.ACTS=0;const plain=async f=>{const r=await fetch('acts.pck');if(!r.ok)throw Error('acts '+r.status);const n=+r.headers.get('content-length')||3e8,rd=r.body.getReader(),L=[];let k=0;for(;;){const{done,value}=await rd.read();if(done)break;L.push(value);k+=value.length;f(k/n)}return new Blob(L).arrayBuffer()};
+const acts=()=>(window.ACTS_LOAD||plain)(v=>{window.ACTS=Math.min(.99,v)}).then(b=>{actsBuf=b;window.ACTS=1},e=>{console.warn('новые главы:',e&&e.message);setTimeout(acts,8000)});
+window.ACTS_COPY=()=>{if(actsBuf){engine.copyToFS('/tmp/acts.pck',actsBuf);actsBuf=null}return 1};
+engine.startGame({onProgress:(c,t)=>{if(t>0){$('fill').style.width=(c/t*100)+'%';$('num').textContent=mb(c)+' из '+mb(t)+' МБ';if(c>=t){$('what').textContent='Подготовка залов';$('num').textContent=''}}}}).then(()=>{acts();
+ const enter=()=>{clearInterval(tt);st.classList.add('out');const c=$('canvas');c.focus();for(const n of['mousedown','mouseup'])c.dispatchEvent(new MouseEvent(n,{bubbles:true,clientX:2,clientY:2,button:1}));setTimeout(()=>st.remove(),1200)};
+ const ready=()=>{if(q.has('auto')||q.has('nogate')||q.has('go')){enter();return}$('ld').style.display='none';$('go').style.display='inline-block';$('go').onclick=enter;addEventListener('keydown',function k(e){if(e.code==='Enter'||e.code==='Space'){removeEventListener('keydown',k);enter()}})};
+ let n=0;const w=()=>{const g=window.GS||{};if(g.load)$('num').textContent=Math.round(g.load*100)+' %';if(g.ready||++n>400)ready();else setTimeout(w,150)};w();
+},fail);
+})();
+</script>
+</body>
+</html>

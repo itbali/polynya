@@ -1,0 +1,12 @@
+{
+ "caption": "quiet ending, dawn over a snowy town after a long night, simple hopeful piano melody, soft strings, warm analog pads, relief and gratitude, no drums, cinematic, instrumental",
+ "sec": 90.0,
+ "seed": 36,
+ "bpm": null,
+ "key": null,
+ "dit": "acestep-v15-turbo",
+ "lm": "none",
+ "load_s": 24.2,
+ "gen_s": 39.7,
+ "model": "ACE-Step 1.5 (MIT)"
+}

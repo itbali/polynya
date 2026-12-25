@@ -1,0 +1,12 @@
+{
+ "caption": "final confrontation with a friend fused with living crystal, slow heavy orchestral hybrid, tolling low bells, mournful cello theme over pounding drums and distorted synth bass, tragic and majestic, sci-fi shooter final boss, instrumental",
+ "sec": 130.0,
+ "seed": 35,
+ "bpm": 118,
+ "key": null,
+ "dit": "acestep-v15-turbo",
+ "lm": "none",
+ "load_s": 24.2,
+ "gen_s": 47.0,
+ "model": "ACE-Step 1.5 (MIT)"
+}

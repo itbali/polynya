@@ -1,0 +1,12 @@
+{
+ "caption": "colossal sea monster battle on a frozen ship deck at night, thunderous taiko and industrial drums, low brass stabs, grinding distorted synth bass, dissonant string runs, aurora choir, relentless and epic, sci-fi shooter boss music, instrumental",
+ "sec": 120.0,
+ "seed": 32,
+ "bpm": 146,
+ "key": null,
+ "dit": "acestep-v15-turbo",
+ "lm": "none",
+ "load_s": 25.6,
+ "gen_s": 111.5,
+ "model": "ACE-Step 1.5 (MIT)"
+}

@@ -1,0 +1,2380 @@
+{
+"pistol_1": {
+"score": 0.6,
+"take": "pistol_1.151.wav",
+"top": {
+"gunshot_gunfire": 0.86,
+"slap_smack": 0.53,
+"music": 0.36,
+"whoosh_swoosh_swish": 0.26,
+"firecracker": 0.26,
+"trombone": 0.24,
+"artillery_fire": 0.22,
+"door": 0.17,
+"brass_instrument": 0.17
+},
+"clip": 0.0002,
+"n": 2
+},
+"pistol_2": {
+"score": 0.62,
+"take": "pistol_2.201.wav",
+"top": {
+"gunshot_gunfire": 0.85,
+"firecracker": 0.35,
+"whoosh_swoosh_swish": 0.34,
+"door": 0.3,
+"music": 0.3,
+"slap_smack": 0.23,
+"artillery_fire": 0.23,
+"door_slam": 0.18,
+"thump_thud": 0.16
+},
+"clip": 0.00024,
+"n": 2
+},
+"pistol_3": {
+"score": 0.79,
+"take": "pistol_3.251.wav",
+"top": {
+"gunshot_gunfire": 0.95,
+"artillery_fire": 0.61,
+"firecracker": 0.53,
+"insect": 0.36,
+"mosquito_buzz": 0.35,
+"fireworks": 0.32,
+"music": 0.27,
+"trombone": 0.24,
+"brass_instrument": 0.22
+},
+"clip": 0.0,
+"n": 2
+},
+"shotgun": {
+"score": 0.45,
+"take": "shotgun.103.wav",
+"top": {
+"door": 0.93,
+"fireworks": 0.91,
+"door_slam": 0.9,
+"firecracker": 0.9,
+"music": 0.75,
+"brass_instrument": 0.54,
+"whoosh_swoosh_swish": 0.53,
+"piano": 0.52,
+"keyboard_musical": 0.52
+},
+"clip": 0.0,
+"n": 6
+},
+"pump": {
+"score": 0.65,
+"take": "pump.101.wav",
+"top": {
+"typewriter": 0.87,
+"typing": 0.7,
+"camera": 0.41,
+"music": 0.36,
+"slap_smack": 0.34,
+"gunshot_gunfire": 0.33,
+"keyboard_musical": 0.19,
+"finger_snapping": 0.15,
+"piano": 0.14
+},
+"clip": 0.0,
+"n": 2
+},
+"reload_pistol": {
+"score": 0.69,
+"take": "reload_pistol.101.wav",
+"top": {
+"coin_dropping": 0.95,
+"camera": 0.92,
+"squeak": 0.51,
+"tearing": 0.4,
+"music": 0.38,
+"scissors": 0.29,
+"crumpling_crinkling": 0.25,
+"slap_smack": 0.25,
+"brass_instrument": 0.17
+},
+"clip": 0.0,
+"n": 2
+},
+"arc_1": {
+"score": 0.65,
+"take": "arc_1.154.wav",
+"top": {
+"fire": 0.82,
+"fire_crackle": 0.82,
+"firecracker": 0.7,
+"fireworks": 0.55,
+"finger_snapping": 0.31,
+"music": 0.28,
+"typewriter": 0.25,
+"frying_food": 0.2,
+"tearing": 0.18
+},
+"clip": 0.0,
+"n": 4
+},
+"arc_2": {
+"score": 0.51,
+"take": "arc_2.201.wav",
+"top": {
+"firecracker": 0.81,
+"fire_crackle": 0.76,
+"fire": 0.71,
+"snake_rattle": 0.65,
+"fireworks": 0.57,
+"wood_cracking": 0.51,
+"music": 0.49,
+"rattle_instrument": 0.34,
+"coin_dropping": 0.31
+},
+"clip": 3e-05,
+"n": 6
+},
+"arc_3": {
+"score": 0.47,
+"take": "arc_3.261.wav",
+"top": {
+"fly_buzz": 0.68,
+"insect": 0.67,
+"mosquito_buzz": 0.49,
+"music": 0.35,
+"typewriter": 0.34,
+"typing": 0.33,
+"bee_buzz": 0.31,
+"fire_crackle": 0.23,
+"coin_dropping": 0.21
+},
+"clip": 0.0,
+"n": 12
+},
+"orb": {
+"score": 0.67,
+"take": "orb.102.wav",
+"top": {
+"whoosh_swoosh_swish": 0.91,
+"music": 0.4,
+"insect": 0.36,
+"fly_buzz": 0.34,
+"drawer_open_close": 0.32,
+"door_sliding": 0.27,
+"mosquito_buzz": 0.27,
+"zipper": 0.24,
+"wind": 0.22
+},
+"clip": 0.0,
+"n": 2
+},
+"orb_hit": {
+"score": 0.48,
+"take": "orb_hit.104.wav",
+"top": {
+"boom": 0.87,
+"whoosh_swoosh_swish": 0.83,
+"music": 0.65,
+"brass_instrument": 0.57,
+"door": 0.53,
+"gunshot_gunfire": 0.51,
+"saxophone": 0.5,
+"wind_instrument": 0.49,
+"artillery_fire": 0.47
+},
+"clip": 0.0,
+"n": 6
+},
+"explode": {
+"score": 0.43,
+"take": "explode.102.wav",
+"top": {
+"door": 0.97,
+"door_slam": 0.92,
+"whoosh_swoosh_swish": 0.86,
+"boom": 0.84,
+"music": 0.73,
+"brass_instrument": 0.57,
+"timpani": 0.56,
+"door_sliding": 0.54,
+"knock": 0.52
+},
+"clip": 0.00025,
+"n": 6
+},
+"blast_far": {
+"score": 0.57,
+"take": "blast_far.104.wav",
+"top": {
+"artillery_fire": 0.98,
+"whoosh_swoosh_swish": 0.95,
+"gunshot_gunfire": 0.95,
+"boom": 0.95,
+"firecracker": 0.84,
+"fireworks": 0.81,
+"music": 0.68,
+"door": 0.63,
+"trombone": 0.62
+},
+"clip": 0.0,
+"n": 4
+},
+"swing_1": {
+"score": 0.78,
+"take": "swing_1.152.wav",
+"top": {
+"whoosh_swoosh_swish": 0.97,
+"thump_thud": 0.44,
+"squeak": 0.43,
+"door": 0.39,
+"zipper": 0.39,
+"music": 0.31,
+"knock": 0.24,
+"door_slam": 0.17,
+"keyboard_musical": 0.14
+},
+"clip": 0.0,
+"n": 2
+},
+"swing_2": {
+"score": 0.76,
+"take": "swing_2.201.wav",
+"top": {
+"whoosh_swoosh_swish": 0.98,
+"squeak": 0.84,
+"door": 0.56,
+"zipper": 0.48,
+"mosquito_buzz": 0.47,
+"door_slam": 0.45,
+"music": 0.37,
+"thump_thud": 0.28,
+"door_sliding": 0.26
+},
+"clip": 0.0,
+"n": 2
+},
+"swing_3": {
+"score": 0.73,
+"take": "swing_3.254.wav",
+"top": {
+"whoosh_swoosh_swish": 0.94,
+"slap_smack": 0.65,
+"zipper": 0.56,
+"music": 0.35,
+"keyboard_musical": 0.2,
+"thump_thud": 0.19,
+"hammer": 0.18,
+"mosquito_buzz": 0.15,
+"gunshot_gunfire": 0.15
+},
+"clip": 0.0,
+"n": 4
+},
+"clang_1": {
+"score": 0.76,
+"take": "clang_1.151.wav",
+"top": {
+"hammer": 0.76,
+"dishes_pots_pans": 0.74,
+"cutlery_silverware": 0.68,
+"mosquito_buzz": 0.59,
+"insect": 0.52,
+"cymbal": 0.44,
+"glass_clink": 0.42,
+"fly_buzz": 0.42,
+"hi_hat": 0.39
+},
+"clip": 0.0,
+"n": 2
+},
+"clang_2": {
+"score": -0.55,
+"take": "clang_2.204.wav",
+"top": {
+"music": 0.92,
+"snare_drum": 0.76,
+"percussion": 0.73,
+"piano": 0.71,
+"drum": 0.62,
+"keyboard_musical": 0.58,
+"acoustic_guitar": 0.51,
+"ukulele": 0.46,
+"guitar": 0.43
+},
+"clip": 0.0,
+"n": 12
+},
+"clang_3": {
+"score": 0.41,
+"take": "clang_3.256.wav",
+"top": {
+"mosquito_buzz": 0.91,
+"insect": 0.87,
+"fly_buzz": 0.78,
+"glass_clink": 0.63,
+"music": 0.37,
+"glass_breaking": 0.27,
+"bee_buzz": 0.23,
+"whoosh_swoosh_swish": 0.22,
+"bell": 0.21
+},
+"clip": 0.0,
+"n": 6
+},
+"flesh_hit_1": {
+"score": 0.45,
+"take": "flesh_hit_1.160.wav",
+"top": {
+"wood_cracking": 0.85,
+"fly_buzz": 0.7,
+"mosquito_buzz": 0.68,
+"insect": 0.62,
+"whoosh_swoosh_swish": 0.56,
+"thump_thud": 0.45,
+"door": 0.44,
+"tearing": 0.34,
+"door_slam": 0.33
+},
+"clip": 0.0,
+"n": 12
+},
+"flesh_hit_2": {
+"score": 0.64,
+"take": "flesh_hit_2.205.wav",
+"top": {
+"crushing": 0.8,
+"crumpling_crinkling": 0.66,
+"wood_cracking": 0.64,
+"tearing": 0.53,
+"whoosh_swoosh_swish": 0.4,
+"music": 0.26,
+"thump_thud": 0.15,
+"click": 0.13,
+"wind_instrument": 0.12
+},
+"clip": 0.0,
+"n": 6
+},
+"flesh_hit_3": {
+"score": 0.2,
+"take": "flesh_hit_3.253.wav",
+"top": {
+"wood_cracking": 0.96,
+"thump_thud": 0.43,
+"tearing": 0.43,
+"crumpling_crinkling": 0.42,
+"person_walking": 0.39,
+"music": 0.39,
+"chopping_wood": 0.33,
+"crushing": 0.18,
+"insect": 0.15
+},
+"clip": 0.0,
+"n": 12
+},
+"rifle_1": {
+"score": 0.14,
+"take": "rifle_1.158.wav",
+"top": {
+"firecracker": 0.92,
+"gunshot_gunfire": 0.83,
+"whoosh_swoosh_swish": 0.79,
+"mosquito_buzz": 0.73,
+"artillery_fire": 0.63,
+"brass_instrument": 0.57,
+"trombone": 0.55,
+"fireworks": 0.52,
+"insect": 0.49
+},
+"clip": 0.00223,
+"n": 12
+},
+"rifle_2": {
+"score": 0.69,
+"take": "rifle_2.202.wav",
+"top": {
+"firecracker": 0.94,
+"fireworks": 0.9,
+"gunshot_gunfire": 0.85,
+"artillery_fire": 0.45,
+"music": 0.42,
+"door": 0.41,
+"brass_instrument": 0.29,
+"door_slam": 0.21,
+"trombone": 0.2
+},
+"clip": 0.0,
+"n": 2
+},
+"rifle_3": {
+"score": 0.39,
+"take": "rifle_3.254.wav",
+"top": {
+"firecracker": 0.79,
+"gunshot_gunfire": 0.75,
+"brass_instrument": 0.53,
+"whoosh_swoosh_swish": 0.5,
+"music": 0.49,
+"trombone": 0.44,
+"artillery_fire": 0.38,
+"fireworks": 0.38,
+"slap_smack": 0.24
+},
+"clip": 0.00054,
+"n": 6
+},
+"glass_break": {
+"score": 0.74,
+"take": "glass_break.104.wav",
+"top": {
+"coin_dropping": 0.97,
+"dishes_pots_pans": 0.91,
+"cutlery_silverware": 0.9,
+"crushing": 0.79,
+"glass_clink": 0.74,
+"glass_breaking": 0.67,
+"slap_smack": 0.4,
+"hammer": 0.39,
+"saxophone": 0.29
+},
+"clip": 0.0,
+"n": 4
+},
+"wood_break": {
+"score": 0.89,
+"take": "wood_break.101.wav",
+"top": {
+"wood_cracking": 0.91,
+"insect": 0.84,
+"fly_buzz": 0.83,
+"bee_buzz": 0.61,
+"mosquito_buzz": 0.57,
+"typing": 0.49,
+"tearing": 0.46,
+"crumpling_crinkling": 0.35,
+"typewriter": 0.29
+},
+"clip": 9e-05,
+"n": 2
+},
+"mite_idle": {
+"score": 0.56,
+"take": "mite_idle.101.wav",
+"top": {
+"typing": 0.8,
+"typewriter": 0.61,
+"click": 0.6,
+"typing_computer_keyboard": 0.5,
+"music": 0.4,
+"synthesizer": 0.18,
+"whoosh_swoosh_swish": 0.12,
+"squeak": 0.11,
+"keyboard_musical": 0.09
+},
+"clip": 0.0,
+"n": 2
+},
+"mite_leap": {
+"score": 0.81,
+"take": "mite_leap.101.wav",
+"top": {
+"bird_squawk": 1.0,
+"bird_vocalization": 0.94,
+"bird": 0.88,
+"screaming": 0.65,
+"pig_oink": 0.52,
+"music": 0.31,
+"cat": 0.24,
+"squeak": 0.19,
+"fowl": 0.19
+},
+"clip": 0.0,
+"n": 2
+},
+"mite_die": {
+"score": 0.55,
+"take": "mite_die.112.wav",
+"top": {
+"squeak": 0.75,
+"dog_growl": 0.73,
+"pig_oink": 0.65,
+"dog": 0.52,
+"biting": 0.47,
+"horse_neigh": 0.39,
+"music": 0.33,
+"wind_instrument": 0.32,
+"burp": 0.3
+},
+"clip": 0.0,
+"n": 12
+},
+"carrier_idle": {
+"score": 0.84,
+"take": "carrier_idle.101.wav",
+"top": {
+"burp": 1.0,
+"cough": 0.45,
+"music": 0.26,
+"hiccup": 0.25,
+"gargling": 0.21,
+"laughter": 0.16,
+"sheep_bleat": 0.15,
+"sigh": 0.15,
+"pig_oink": 0.15
+},
+"clip": 0.0,
+"n": 2
+},
+"carrier_attack": {
+"score": 0.67,
+"take": "carrier_attack.101.wav",
+"top": {
+"dog_growl": 0.81,
+"sigh": 0.66,
+"dog": 0.57,
+"snoring": 0.45,
+"breathing": 0.37,
+"music": 0.24,
+"whoosh_swoosh_swish": 0.24,
+"cough": 0.16,
+"thump_thud": 0.14
+},
+"clip": 0.0,
+"n": 2
+},
+"carrier_die": {
+"score": 1.0,
+"take": "carrier_die.102.wav",
+"top": {
+"burp": 1.0,
+"screaming": 0.77,
+"vehicle_skidding": 0.74,
+"sigh": 0.68,
+"breathing": 0.65,
+"snoring": 0.54,
+"mosquito_buzz": 0.5,
+"nose_blowing": 0.49,
+"dog_growl": 0.44
+},
+"clip": 0.0,
+"n": 2
+},
+"hound_idle": {
+"score": 0.7,
+"take": "hound_idle.104.wav",
+"top": {
+"mosquito_buzz": 0.87,
+"lion_roar": 0.84,
+"fly_buzz": 0.66,
+"insect": 0.63,
+"burp": 0.51,
+"dog_growl": 0.26,
+"music": 0.23,
+"whale_vocalization": 0.2,
+"pig_oink": 0.18
+},
+"clip": 0.0,
+"n": 4
+},
+"hound_charge": {
+"score": 0.66,
+"take": "hound_charge.102.wav",
+"top": {
+"dog": 0.97,
+"fly_buzz": 0.92,
+"insect": 0.85,
+"mosquito_buzz": 0.76,
+"bee_buzz": 0.67,
+"dog_growl": 0.67,
+"screaming": 0.66,
+"dog_howl": 0.65,
+"dog_bark": 0.62
+},
+"clip": 0.0,
+"n": 2
+},
+"hound_blast": {
+"score": 0.52,
+"take": "hound_blast.106.wav",
+"top": {
+"artillery_fire": 0.93,
+"gunshot_gunfire": 0.89,
+"boom": 0.87,
+"door": 0.8,
+"whoosh_swoosh_swish": 0.71,
+"music": 0.68,
+"squeak": 0.63,
+"trombone": 0.52,
+"firecracker": 0.49
+},
+"clip": 0.0,
+"n": 6
+},
+"hound_die": {
+"score": 0.74,
+"take": "hound_die.101.wav",
+"top": {
+"screaming": 0.96,
+"vehicle_skidding": 0.87,
+"race_car": 0.49,
+"dog": 0.45,
+"music": 0.36,
+"brass_instrument": 0.33,
+"burp": 0.32,
+"insect": 0.32,
+"fly_buzz": 0.29
+},
+"clip": 0.0,
+"n": 2
+},
+"spitter_idle": {
+"score": 0.8,
+"take": "spitter_idle.102.wav",
+"top": {
+"frog": 0.91,
+"frog_croak": 0.89,
+"pig_oink": 0.49,
+"horse_neigh": 0.48,
+"burp": 0.32,
+"snoring": 0.22,
+"music": 0.18,
+"breathing": 0.17,
+"dog": 0.1
+},
+"clip": 0.0,
+"n": 2
+},
+"spit": {
+"score": 0.31,
+"take": "spit.106.wav",
+"top": {
+"pig_oink": 0.56,
+"whoosh_swoosh_swish": 0.52,
+"music": 0.35,
+"slap_smack": 0.23,
+"wood_cracking": 0.21,
+"keyboard_musical": 0.18,
+"tearing": 0.17,
+"sneeze": 0.17,
+"zipper": 0.14
+},
+"clip": 0.0,
+"n": 6
+},
+"acid_hit": {
+"score": 0.75,
+"take": "acid_hit.102.wav",
+"top": {
+"snake_hiss": 0.88,
+"tearing": 0.61,
+"nose_blowing": 0.44,
+"crushing": 0.29,
+"firecracker": 0.28,
+"fire": 0.25,
+"fire_crackle": 0.25,
+"insect": 0.23,
+"music": 0.21
+},
+"clip": 0.0,
+"n": 2
+},
+"spitter_die": {
+"score": 0.75,
+"take": "spitter_die.102.wav",
+"top": {
+"pig_oink": 0.97,
+"burp": 0.88,
+"dog_growl": 0.87,
+"dog": 0.67,
+"disc_scratching": 0.44,
+"laughter": 0.38,
+"music": 0.36,
+"keyboard_musical": 0.18,
+"giggling": 0.18
+},
+"clip": 0.0,
+"n": 2
+},
+"soldier_die": {
+"score": 0.6,
+"take": "soldier_die.104.wav",
+"top": {
+"door": 0.86,
+"whoosh_swoosh_swish": 0.74,
+"door_slam": 0.72,
+"door_sliding": 0.64,
+"sigh": 0.46,
+"horse_neigh": 0.42,
+"music": 0.34,
+"knock": 0.33,
+"power_windows": 0.33
+},
+"clip": 0.0,
+"n": 12
+},
+"soldier_pain_1": {
+"score": 0.7,
+"take": "soldier_pain_1.152.wav",
+"top": {
+"sigh": 0.93,
+"sneeze": 0.81,
+"mosquito_buzz": 0.59,
+"dog": 0.48,
+"nose_blowing": 0.46,
+"music": 0.38,
+"dog_bark": 0.31,
+"dog_growl": 0.31,
+"whoosh_swoosh_swish": 0.27
+},
+"clip": 0.0,
+"n": 2
+},
+"soldier_pain_2": {
+"score": 0.83,
+"take": "soldier_pain_2.202.wav",
+"top": {
+"sigh": 1.0,
+"cough": 0.63,
+"laughter": 0.38,
+"nose_blowing": 0.28,
+"speech": 0.28,
+"sneeze": 0.27,
+"burp": 0.27,
+"screaming": 0.25,
+"mosquito_buzz": 0.21
+},
+"clip": 0.0,
+"n": 2
+},
+"soldier_pain_3": {
+"score": 0.6,
+"take": "soldier_pain_3.261.wav",
+"top": {
+"screaming": 0.73,
+"dog": 0.7,
+"dog_howl": 0.58,
+"crying_sobbing": 0.57,
+"baby_crying": 0.53,
+"sigh": 0.45,
+"cat_meow": 0.36,
+"dog_growl": 0.3,
+"cat": 0.29
+},
+"clip": 0.0,
+"n": 12
+},
+"drone_idle": {
+"score": 0.41,
+"take": "drone_idle.110.wav",
+"top": {
+"mosquito_buzz": 0.91,
+"insect": 0.89,
+"fly_buzz": 0.85,
+"music": 0.84,
+"zipper": 0.69,
+"door": 0.61,
+"plucked_string_instrument": 0.6,
+"guitar": 0.59,
+"electric_guitar": 0.52
+},
+"clip": 0.0,
+"n": 12
+},
+"drone_shot": {
+"score": 0.41,
+"take": "drone_shot.101.wav",
+"top": {
+"mosquito_buzz": 0.96,
+"music": 0.92,
+"synthesizer": 0.83,
+"insect": 0.82,
+"fly_buzz": 0.8,
+"keyboard_musical": 0.79,
+"whoosh_swoosh_swish": 0.68,
+"plucked_string_instrument": 0.56,
+"disc_scratching": 0.5
+},
+"clip": 0.0,
+"n": 6
+},
+"drone_die": {
+"score": 0.81,
+"take": "drone_die.107.wav",
+"top": {
+"fly_buzz": 0.94,
+"insect": 0.92,
+"firecracker": 0.75,
+"bee_buzz": 0.73,
+"mosquito_buzz": 0.66,
+"typewriter": 0.53,
+"crushing": 0.52,
+"blender": 0.51,
+"artillery_fire": 0.37
+},
+"clip": 0.00065,
+"n": 8
+},
+"boss_roar": {
+"score": 0.52,
+"take": "boss_roar.102.wav",
+"top": {
+"burp": 1.0,
+"dog_growl": 0.94,
+"snoring": 0.83,
+"breathing": 0.72,
+"music": 0.7,
+"dog": 0.64,
+"guitar": 0.43,
+"whoosh_swoosh_swish": 0.42,
+"plucked_string_instrument": 0.4
+},
+"clip": 0.0,
+"n": 6
+},
+"boss_pain": {
+"score": 0.67,
+"take": "boss_pain.104.wav",
+"top": {
+"lion_roar": 0.97,
+"music": 0.43,
+"dog_growl": 0.43,
+"toilet_flush": 0.4,
+"whoosh_swoosh_swish": 0.4,
+"brass_instrument": 0.39,
+"door": 0.38,
+"trombone": 0.34,
+"door_slam": 0.27
+},
+"clip": 0.00022,
+"n": 4
+},
+"boss_die": {
+"score": 0.36,
+"take": "boss_die.105.wav",
+"top": {
+"dog_growl": 0.86,
+"synthesizer": 0.84,
+"music": 0.83,
+"whoosh_swoosh_swish": 0.83,
+"keyboard_musical": 0.81,
+"snoring": 0.71,
+"door": 0.64,
+"breathing": 0.62,
+"engine_accelerating_revving": 0.49
+},
+"clip": 0.0,
+"n": 12
+},
+"boss_emerge": {
+"score": 0.41,
+"take": "boss_emerge.102.wav",
+"top": {
+"eruption": 0.81,
+"thunder": 0.74,
+"thunderstorm": 0.74,
+"whoosh_swoosh_swish": 0.69,
+"music": 0.67,
+"brass_instrument": 0.49,
+"door": 0.42,
+"artillery_fire": 0.37,
+"squeak": 0.37
+},
+"clip": 0.0,
+"n": 6
+},
+"boss_shot": {
+"score": 0.46,
+"take": "boss_shot.103.wav",
+"top": {
+"door": 0.94,
+"whoosh_swoosh_swish": 0.93,
+"door_sliding": 0.79,
+"music": 0.78,
+"door_slam": 0.68,
+"brass_instrument": 0.51,
+"mosquito_buzz": 0.5,
+"thump_thud": 0.49,
+"boom": 0.41
+},
+"clip": 0.0,
+"n": 6
+},
+"boss_slam": {
+"score": 0.42,
+"take": "boss_slam.108.wav",
+"top": {
+"door": 0.95,
+"door_slam": 0.89,
+"music": 0.89,
+"timpani": 0.88,
+"whoosh_swoosh_swish": 0.76,
+"drum": 0.75,
+"gunshot_gunfire": 0.73,
+"brass_instrument": 0.69,
+"percussion": 0.68
+},
+"clip": 0.0,
+"n": 12
+},
+"shield_hit": {
+"score": 0.38,
+"take": "shield_hit.111.wav",
+"top": {
+"fire_crackle": 0.64,
+"fire": 0.62,
+"music": 0.43,
+"mosquito_buzz": 0.42,
+"firecracker": 0.41,
+"fly_buzz": 0.37,
+"insect": 0.31,
+"fireworks": 0.24,
+"saxophone": 0.21
+},
+"clip": 0.0,
+"n": 12
+},
+"portal_surge": {
+"score": 0.59,
+"take": "portal_surge.102.wav",
+"top": {
+"thunder": 0.96,
+"thunderstorm": 0.96,
+"eruption": 0.66,
+"music": 0.61,
+"wind_noise_microphone": 0.5,
+"wind": 0.48,
+"fireworks": 0.41,
+"rain": 0.38,
+"firecracker": 0.35
+},
+"clip": 0.0,
+"n": 2
+},
+"blast_door": {
+"score": 0.59,
+"take": "blast_door.104.wav",
+"top": {
+"door": 0.97,
+"door_sliding": 0.95,
+"drawer_open_close": 0.87,
+"door_slam": 0.78,
+"music": 0.63,
+"trombone": 0.62,
+"brass_instrument": 0.54,
+"mosquito_buzz": 0.51,
+"wind_instrument": 0.47
+},
+"clip": 0.0,
+"n": 4
+},
+"door_open": {
+"score": 0.95,
+"take": "door_open.101.wav",
+"top": {
+"door": 0.95,
+"door_slam": 0.85,
+"door_sliding": 0.78,
+"mosquito_buzz": 0.72,
+"insect": 0.48,
+"drum": 0.36,
+"hammer": 0.35,
+"typewriter": 0.32,
+"slap_smack": 0.3
+},
+"clip": 0.0,
+"n": 2
+},
+"turbine_start": {
+"score": 0.23,
+"take": "turbine_start.108.wav",
+"top": {
+"typing": 0.81,
+"typewriter": 0.78,
+"didgeridoo": 0.6,
+"music": 0.58,
+"engine_accelerating_revving": 0.58,
+"engine": 0.55,
+"microwave_oven": 0.51,
+"mechanical_fan": 0.47,
+"motorcycle": 0.44
+},
+"clip": 0.0,
+"n": 8
+},
+"coil": {
+"score": 0.85,
+"take": "coil.101.wav",
+"top": {
+"snake_hiss": 0.97,
+"firecracker": 0.85,
+"drill": 0.72,
+"fireworks": 0.55,
+"nose_blowing": 0.54,
+"breathing": 0.53,
+"fire_crackle": 0.53,
+"power_tool": 0.5,
+"fire": 0.49
+},
+"clip": 0.0,
+"n": 2
+},
+"switch": {
+"score": 0.59,
+"take": "switch.101.wav",
+"top": {
+"typewriter": 0.99,
+"typing": 0.97,
+"drawer_open_close": 0.79,
+"mosquito_buzz": 0.65,
+"insect": 0.6,
+"music": 0.33,
+"whoosh_swoosh_swish": 0.29,
+"fly_buzz": 0.29,
+"hammer": 0.25
+},
+"clip": 0.0,
+"n": 2
+},
+"step_concrete_1": {
+"score": 0.69,
+"take": "step_concrete_1.151.wav",
+"top": {
+"door": 0.94,
+"knock": 0.91,
+"door_slam": 0.78,
+"mosquito_buzz": 0.42,
+"music": 0.37,
+"fly_buzz": 0.34,
+"insect": 0.29,
+"thump_thud": 0.28,
+"tap": 0.24
+},
+"clip": 0.0,
+"n": 2
+},
+"step_concrete_2": {
+"score": 0.76,
+"take": "step_concrete_2.202.wav",
+"top": {
+"door": 0.94,
+"knock": 0.93,
+"door_slam": 0.62,
+"music": 0.29,
+"hammer": 0.26,
+"tap": 0.16,
+"squeak": 0.1,
+"liquid_spraying": 0.1,
+"writing": 0.09
+},
+"clip": 0.0,
+"n": 2
+},
+"step_concrete_3": {
+"score": 0.66,
+"take": "step_concrete_3.251.wav",
+"top": {
+"door": 0.98,
+"door_slam": 0.95,
+"knock": 0.8,
+"door_sliding": 0.55,
+"music": 0.24,
+"power_windows": 0.17,
+"tap": 0.17,
+"writing": 0.16,
+"hammer": 0.15
+},
+"clip": 0.0,
+"n": 2
+},
+"step_metal_1": {
+"score": 0.84,
+"take": "step_metal_1.152.wav",
+"top": {
+"door": 0.97,
+"door_sliding": 0.9,
+"door_slam": 0.89,
+"hammer": 0.52,
+"slap_smack": 0.31,
+"mosquito_buzz": 0.27,
+"thump_thud": 0.26,
+"drawer_open_close": 0.23,
+"music": 0.22
+},
+"clip": 0.0,
+"n": 2
+},
+"step_metal_2": {
+"score": 0.82,
+"take": "step_metal_2.202.wav",
+"top": {
+"door": 0.98,
+"door_slam": 0.95,
+"door_sliding": 0.8,
+"knock": 0.53,
+"hammer": 0.52,
+"power_windows": 0.52,
+"mosquito_buzz": 0.29,
+"fly_buzz": 0.29,
+"music": 0.27
+},
+"clip": 0.0,
+"n": 2
+},
+"step_metal_3": {
+"score": 0.67,
+"take": "step_metal_3.252.wav",
+"top": {
+"door": 0.92,
+"door_slam": 0.81,
+"knock": 0.59,
+"hammer": 0.47,
+"firecracker": 0.42,
+"music": 0.41,
+"whoosh_swoosh_swish": 0.4,
+"gunshot_gunfire": 0.37,
+"artillery_fire": 0.3
+},
+"clip": 0.0,
+"n": 2
+},
+"step_snow_1": {
+"score": 0.52,
+"take": "step_snow_1.153.wav",
+"top": {
+"tearing": 0.69,
+"crumpling_crinkling": 0.65,
+"person_walking": 0.31,
+"fire_crackle": 0.28,
+"whoosh_swoosh_swish": 0.24,
+"fire": 0.24,
+"crushing": 0.23,
+"music": 0.22,
+"zipper": 0.19
+},
+"clip": 0.0,
+"n": 6
+},
+"step_snow_2": {
+"score": 0.62,
+"take": "step_snow_2.204.wav",
+"top": {
+"tearing": 0.64,
+"crumpling_crinkling": 0.62,
+"person_walking": 0.56,
+"squeak": 0.39,
+"thump_thud": 0.26,
+"crushing": 0.25,
+"fire_crackle": 0.22,
+"wood_cracking": 0.2,
+"whoosh_swoosh_swish": 0.2
+},
+"clip": 0.0,
+"n": 4
+},
+"step_snow_3": {
+"score": 0.55,
+"take": "step_snow_3.252.wav",
+"top": {
+"tearing": 0.7,
+"crumpling_crinkling": 0.69,
+"person_walking": 0.66,
+"door": 0.27,
+"whoosh_swoosh_swish": 0.26,
+"fire_crackle": 0.26,
+"music": 0.24,
+"fire": 0.22,
+"zipper": 0.15
+},
+"clip": 0.0,
+"n": 6
+},
+"step_tile_1": {
+"score": 0.71,
+"take": "step_tile_1.151.wav",
+"top": {
+"knock": 0.91,
+"door": 0.73,
+"hammer": 0.47,
+"mosquito_buzz": 0.46,
+"music": 0.34,
+"door_slam": 0.26,
+"whoosh_swoosh_swish": 0.24,
+"insect": 0.22,
+"keyboard_musical": 0.2
+},
+"clip": 0.0,
+"n": 2
+},
+"step_tile_2": {
+"score": 0.67,
+"take": "step_tile_2.202.wav",
+"top": {
+"knock": 0.9,
+"door": 0.7,
+"hammer": 0.53,
+"door_slam": 0.44,
+"mosquito_buzz": 0.42,
+"music": 0.38,
+"thump_thud": 0.25,
+"whoosh_swoosh_swish": 0.22,
+"insect": 0.22
+},
+"clip": 0.0,
+"n": 2
+},
+"step_tile_3": {
+"score": 0.59,
+"take": "step_tile_3.252.wav",
+"top": {
+"door": 0.88,
+"knock": 0.84,
+"door_slam": 0.7,
+"music": 0.42,
+"squeak": 0.42,
+"thump_thud": 0.19,
+"keyboard_musical": 0.18,
+"hammer": 0.17,
+"tap": 0.14
+},
+"clip": 0.0,
+"n": 2
+},
+"player_hurt_1": {
+"score": 0.76,
+"take": "player_hurt_1.151.wav",
+"top": {
+"sigh": 0.98,
+"lion_roar": 0.8,
+"breathing": 0.7,
+"mosquito_buzz": 0.48,
+"gasp": 0.48,
+"nose_blowing": 0.4,
+"insect": 0.37,
+"music": 0.37,
+"fly_buzz": 0.33
+},
+"clip": 0.0,
+"n": 2
+},
+"player_hurt_2": {
+"score": 0.76,
+"take": "player_hurt_2.202.wav",
+"top": {
+"breathing": 0.98,
+"snoring": 0.91,
+"gasp": 0.88,
+"sigh": 0.87,
+"whoosh_swoosh_swish": 0.37,
+"music": 0.36,
+"door": 0.27,
+"burp": 0.17,
+"knock": 0.13
+},
+"clip": 0.0,
+"n": 2
+},
+"player_hurt_3": {
+"score": 0.63,
+"take": "player_hurt_3.252.wav",
+"top": {
+"burp": 0.98,
+"cough": 0.8,
+"pig_oink": 0.48,
+"music": 0.29,
+"mosquito_buzz": 0.24,
+"frog": 0.23,
+"frog_croak": 0.18,
+"sigh": 0.16,
+"whoosh_swoosh_swish": 0.14
+},
+"clip": 0.0,
+"n": 2
+},
+"medkit": {
+"score": 0.63,
+"take": "medkit.102.wav",
+"top": {
+"tearing": 0.88,
+"crumpling_crinkling": 0.58,
+"zipper": 0.58,
+"insect": 0.45,
+"fly_buzz": 0.43,
+"music": 0.42,
+"mosquito_buzz": 0.36,
+"bee_buzz": 0.27,
+"whoosh_swoosh_swish": 0.23
+},
+"clip": 0.0,
+"n": 2
+},
+"mine_place": {
+"score": 0.74,
+"take": "mine_place.103.wav",
+"top": {
+"knock": 0.98,
+"door": 0.94,
+"hammer": 0.58,
+"door_slam": 0.36,
+"music": 0.34,
+"tap": 0.33,
+"thump_thud": 0.21,
+"door_sliding": 0.2,
+"power_windows": 0.19
+},
+"clip": 0.0,
+"n": 4
+},
+"amb_base": {
+"score": 0.11,
+"take": "amb_base.107.wav",
+"top": {
+"microwave_oven": 0.81,
+"music": 0.75,
+"mechanical_fan": 0.56,
+"engine_accelerating_revving": 0.51,
+"foghorn": 0.36,
+"engine": 0.36,
+"didgeridoo": 0.29,
+"motorcycle": 0.29,
+"race_car": 0.28
+},
+"clip": 0.0,
+"n": 12
+},
+"amb_hall": {
+"score": 0.36,
+"take": "amb_hall.105.wav",
+"top": {
+"door_slam": 0.91,
+"door": 0.9,
+"subway_metro": 0.88,
+"timpani": 0.88,
+"music": 0.86,
+"rail_transport": 0.85,
+"engine_accelerating_revving": 0.78,
+"brass_instrument": 0.73,
+"trombone": 0.72
+},
+"clip": 0.0,
+"n": 12
+},
+"amb_cave": {
+"score": -0.53,
+"take": "amb_cave.101.wav",
+"top": {
+"music": 0.89,
+"keyboard_musical": 0.88,
+"synthesizer": 0.87,
+"whoosh_swoosh_swish": 0.67,
+"piano": 0.63,
+"whale_vocalization": 0.56,
+"electric_piano": 0.55,
+"eruption": 0.28,
+"door": 0.23
+},
+"clip": 0.0,
+"n": 6
+},
+"amb_wind": {
+"score": -0.09,
+"take": "amb_wind.103.wav",
+"top": {
+"air_horn": 0.71,
+"door": 0.67,
+"music": 0.64,
+"truck": 0.56,
+"whoosh_swoosh_swish": 0.42,
+"wind": 0.34,
+"insect": 0.32,
+"fly_buzz": 0.31,
+"keyboard_musical": 0.28
+}
+},
+"skat_idle": {
+"score": 0.71,
+"take": "skat_idle.102.wav",
+"top": {
+"pig_oink": 0.99,
+"burp": 0.92,
+"music": 0.47,
+"click": 0.35,
+"dog_growl": 0.18,
+"squeak": 0.16,
+"keyboard_musical": 0.15,
+"writing": 0.14,
+"whoosh_swoosh_swish": 0.13
+},
+"clip": 0.0,
+"n": 2
+},
+"skat_aim": {
+"score": 0.25,
+"take": "skat_aim.105.wav",
+"top": {
+"snoring": 0.9,
+"breathing": 0.81,
+"lion_roar": 0.48,
+"pig_oink": 0.41,
+"dog_growl": 0.38,
+"guitar": 0.36,
+"music": 0.36,
+"toilet_flush": 0.33,
+"plucked_string_instrument": 0.32
+},
+"clip": 9e-05,
+"n": 6
+},
+"skat_dive": {
+"score": 0.68,
+"take": "skat_dive.107.wav",
+"top": {
+"squeak": 1.0,
+"door_slam": 0.98,
+"door": 0.97,
+"whoosh_swoosh_swish": 0.79,
+"door_sliding": 0.75,
+"zipper": 0.51,
+"mosquito_buzz": 0.48,
+"fly_buzz": 0.45,
+"knock": 0.4
+},
+"clip": 0.00056,
+"n": 8
+},
+"skat_shot": {
+"score": 0.7,
+"take": "skat_shot.101.wav",
+"top": {
+"door": 0.98,
+"whoosh_swoosh_swish": 0.97,
+"door_slam": 0.96,
+"door_sliding": 0.65,
+"zipper": 0.61,
+"knock": 0.56,
+"mosquito_buzz": 0.49,
+"music": 0.45,
+"insect": 0.41
+},
+"clip": 0.0,
+"n": 2
+},
+"skat_pain_1": {
+"score": 0.83,
+"take": "skat_pain_1.152.wav",
+"top": {
+"screaming": 0.99,
+"bird_squawk": 0.64,
+"pig_oink": 0.46,
+"shout": 0.42,
+"bird": 0.32,
+"bird_vocalization": 0.32,
+"squeak": 0.3,
+"music": 0.26,
+"children_shouting": 0.25
+},
+"clip": 0.0,
+"n": 2
+},
+"skat_pain_2": {
+"score": 0.71,
+"take": "skat_pain_2.201.wav",
+"top": {
+"screaming": 0.91,
+"music": 0.34,
+"nose_blowing": 0.32,
+"squeak": 0.22,
+"laughter": 0.21,
+"speech": 0.15,
+"keyboard_musical": 0.14,
+"bird": 0.11,
+"crying_sobbing": 0.1
+},
+"clip": 0.0,
+"n": 2
+},
+"skat_die": {
+"score": 0.67,
+"take": "skat_die.104.wav",
+"top": {
+"lion_roar": 0.98,
+"blender": 0.75,
+"toilet_flush": 0.69,
+"mosquito_buzz": 0.6,
+"saxophone": 0.53,
+"music": 0.51,
+"whale_vocalization": 0.49,
+"brass_instrument": 0.47,
+"wind_instrument": 0.44
+},
+"clip": 0.0,
+"n": 4
+},
+"whale": {
+"score": 0.41,
+"take": "whale.106.wav",
+"top": {
+"whale_vocalization": 0.99,
+"music": 0.97,
+"brass_instrument": 0.97,
+"synthesizer": 0.93,
+"keyboard_musical": 0.92,
+"trombone": 0.92,
+"french_horn": 0.9,
+"theremin": 0.83,
+"guitar": 0.83
+},
+"clip": 0.0,
+"n": 6
+},
+"splash": {
+"score": 0.26,
+"take": "splash.110.wav",
+"top": {
+"water": 0.63,
+"trombone": 0.62,
+"whoosh_swoosh_swish": 0.58,
+"ocean": 0.58,
+"brass_instrument": 0.57,
+"music": 0.52,
+"firecracker": 0.44,
+"sea_waves": 0.43,
+"fireworks": 0.4
+},
+"clip": 0.0,
+"n": 12
+},
+"loop_heli": {
+"score": 0.65,
+"take": "loop_heli.102.wav",
+"top": {
+"helicopter": 0.95,
+"aircraft": 0.86,
+"boiling": 0.66,
+"trombone": 0.5,
+"music": 0.49,
+"gunshot_gunfire": 0.41,
+"brass_instrument": 0.39,
+"firecracker": 0.38,
+"fireworks": 0.37
+},
+"clip": 0.0,
+"n": 2
+},
+"loop_engine": {
+"score": 0.49,
+"take": "loop_engine.103.wav",
+"top": {
+"rail_transport": 0.84,
+"train": 0.82,
+"railroad_car": 0.8,
+"train_horn": 0.75,
+"air_horn": 0.58,
+"truck": 0.41,
+"whoosh_swoosh_swish": 0.36,
+"subway_metro": 0.32,
+"aircraft": 0.32
+},
+"clip": 0.0,
+"n": 6
+},
+"mg_1": {
+"score": 0.68,
+"take": "mg_1.151.wav",
+"top": {
+"gunshot_gunfire": 0.86,
+"firecracker": 0.84,
+"fireworks": 0.68,
+"artillery_fire": 0.65,
+"door": 0.61,
+"whoosh_swoosh_swish": 0.61,
+"door_slam": 0.55,
+"insect": 0.43,
+"mosquito_buzz": 0.31
+},
+"clip": 0.0009,
+"n": 2
+},
+"mg_2": {
+"score": 0.68,
+"take": "mg_2.204.wav",
+"top": {
+"firecracker": 0.91,
+"fireworks": 0.87,
+"gunshot_gunfire": 0.56,
+"artillery_fire": 0.48,
+"eruption": 0.38,
+"music": 0.38,
+"trombone": 0.31,
+"boom": 0.3,
+"hammer": 0.23
+},
+"clip": 0.0,
+"n": 4
+},
+"mg_3": {
+"score": 0.73,
+"take": "mg_3.258.wav",
+"top": {
+"gunshot_gunfire": 0.93,
+"door": 0.64,
+"firecracker": 0.54,
+"door_slam": 0.51,
+"artillery_fire": 0.45,
+"whoosh_swoosh_swish": 0.42,
+"fireworks": 0.41,
+"music": 0.33,
+"trombone": 0.32
+},
+"clip": 0.0,
+"n": 8
+},
+"groan": {
+"score": 0.31,
+"take": "groan.108.wav",
+"top": {
+"door": 0.94,
+"door_sliding": 0.85,
+"door_slam": 0.83,
+"music": 0.74,
+"brass_instrument": 0.67,
+"whoosh_swoosh_swish": 0.54,
+"saxophone": 0.54,
+"wind_instrument": 0.52,
+"knock": 0.49
+},
+"clip": 0.00093,
+"n": 12
+},
+"amb_beyond": {
+"score": -0.51,
+"take": "amb_beyond.101.wav",
+"top": {
+"music": 0.85,
+"keyboard_musical": 0.82,
+"synthesizer": 0.76,
+"singing_bowl": 0.61,
+"whale_vocalization": 0.55,
+"piano": 0.5,
+"boiling": 0.47,
+"zipper": 0.45,
+"tuning_fork": 0.34
+},
+"clip": 0.0,
+"n": 6
+},
+"reload_rifle": {
+"score": 0.63,
+"take": "reload_rifle.102.wav",
+"top": {
+"camera": 0.84,
+"tearing": 0.58,
+"typing": 0.43,
+"typewriter": 0.35,
+"music": 0.35,
+"wood_cracking": 0.3,
+"crumpling_crinkling": 0.23,
+"keyboard_musical": 0.17,
+"typing_computer_keyboard": 0.13
+},
+"clip": 1e-05,
+"n": 2
+},
+"zev_big": {
+"score": 0.66,
+"take": "zev_big.101.wav",
+"top": {
+"pig_oink": 0.87,
+"burp": 0.8,
+"tearing": 0.45,
+"crumpling_crinkling": 0.44,
+"sheep_bleat": 0.24,
+"breathing": 0.21,
+"click": 0.2,
+"snoring": 0.2,
+"music": 0.17
+},
+"clip": 0.0,
+"n": 2
+},
+"zev_1": {
+"score": 0.62,
+"take": "zev_1.152.wav",
+"top": {
+"whoosh_swoosh_swish": 0.79,
+"zipper": 0.69,
+"music": 0.28,
+"thump_thud": 0.17,
+"crushing": 0.16,
+"wood_cracking": 0.14,
+"slap_smack": 0.11,
+"door": 0.11,
+"wind_instrument": 0.1
+},
+"clip": 0.0,
+"n": 2
+},
+"zev_2": {
+"score": 0.48,
+"take": "zev_2.206.wav",
+"top": {
+"whoosh_swoosh_swish": 0.84,
+"music": 0.6,
+"disc_scratching": 0.44,
+"keyboard_musical": 0.37,
+"synthesizer": 0.33,
+"writing": 0.28,
+"zipper": 0.24,
+"liquid_squishing": 0.16,
+"liquid_dripping": 0.15
+},
+"clip": 0.0,
+"n": 6
+},
+"zev_dry": {
+"score": 0.58,
+"take": "zev_dry.106.wav",
+"top": {
+"pig_oink": 0.83,
+"zipper": 0.69,
+"writing": 0.44,
+"music": 0.41,
+"disc_scratching": 0.4,
+"mosquito_buzz": 0.28,
+"insect": 0.22,
+"fly_buzz": 0.21,
+"dog_growl": 0.17
+},
+"clip": 0.0,
+"n": 6
+},
+"rifle_far_1": {
+"score": 0.66,
+"take": "rifle_far_1.151.wav",
+"top": {
+"fireworks": 0.91,
+"firecracker": 0.91,
+"gunshot_gunfire": 0.78,
+"artillery_fire": 0.52,
+"brass_instrument": 0.45,
+"bowling_impact": 0.43,
+"music": 0.41,
+"door": 0.34,
+"trombone": 0.3
+},
+"clip": 0.0,
+"n": 2
+},
+"rifle_far_2": {
+"score": 0.73,
+"take": "rifle_far_2.202.wav",
+"top": {
+"firecracker": 0.93,
+"fireworks": 0.87,
+"gunshot_gunfire": 0.8,
+"artillery_fire": 0.57,
+"music": 0.32,
+"door": 0.25,
+"whoosh_swoosh_swish": 0.25,
+"brass_instrument": 0.24,
+"keyboard_musical": 0.23
+},
+"clip": 2e-05,
+"n": 2
+},
+"amb_ship": {
+"score": -0.5,
+"take": "amb_ship.105.wav",
+"top": {
+"music": 0.84,
+"keyboard_musical": 0.72,
+"synthesizer": 0.6,
+"brass_instrument": 0.57,
+"trombone": 0.53,
+"piano": 0.53,
+"eruption": 0.43,
+"electric_piano": 0.4,
+"whoosh_swoosh_swish": 0.36
+},
+"clip": 0.0,
+"n": 6
+},
+"amb_sea": {
+"score": 0.55,
+"take": "amb_sea.105.wav",
+"top": {
+"ocean": 0.75,
+"sea_waves": 0.62,
+"water": 0.59,
+"wind": 0.5,
+"wind_noise_microphone": 0.5,
+"waterfall": 0.36,
+"music": 0.33,
+"synthesizer": 0.29,
+"whoosh_swoosh_swish": 0.26
+},
+"clip": 0.0,
+"n": 6
+},
+"amb_engine": {
+"score": 0.55,
+"take": "amb_engine.101.wav",
+"top": {
+"rail_transport": 0.86,
+"train": 0.79,
+"railroad_car": 0.76,
+"fly_buzz": 0.63,
+"subway_metro": 0.6,
+"train_horn": 0.53,
+"music": 0.52,
+"brass_instrument": 0.51,
+"trombone": 0.51
+},
+"clip": 0.0,
+"n": 6
+},
+"horn": {
+"score": 0.4,
+"take": "horn.104.wav",
+"top": {
+"foghorn": 0.96,
+"music": 0.94,
+"guitar": 0.9,
+"synthesizer": 0.88,
+"plucked_string_instrument": 0.85,
+"brass_instrument": 0.85,
+"trombone": 0.83,
+"bass_guitar": 0.81,
+"keyboard_musical": 0.79
+},
+"clip": 0.0,
+"n": 6
+},
+"heavy_bash": {
+"score": 0.82,
+"take": "heavy_bash.102.wav",
+"top": {
+"door": 0.82,
+"door_slam": 0.76,
+"fly_buzz": 0.61,
+"mosquito_buzz": 0.59,
+"door_sliding": 0.57,
+"microwave_oven": 0.52,
+"power_windows": 0.49,
+"drawer_open_close": 0.49,
+"hammer": 0.46
+},
+"clip": 0.0,
+"n": 2
+},
+"steam": {
+"score": 0.45,
+"take": "steam.104.wav",
+"top": {
+"snake_hiss": 0.81,
+"liquid_spraying": 0.61,
+"firecracker": 0.52,
+"slap_smack": 0.42,
+"nose_blowing": 0.33,
+"music": 0.26,
+"fireworks": 0.21,
+"trombone": 0.18,
+"brass_instrument": 0.18
+},
+"clip": 0.0,
+"n": 6
+},
+"cage_open": {
+"score": 0.93,
+"take": "cage_open.101.wav",
+"top": {
+"drawer_open_close": 0.93,
+"door_slam": 0.9,
+"coin_dropping": 0.9,
+"door": 0.89,
+"typewriter": 0.67,
+"door_sliding": 0.66,
+"brass_instrument": 0.6,
+"typing": 0.42,
+"squeak": 0.42
+},
+"clip": 0.0,
+"n": 2
+},
+"flood": {
+"score": 0.52,
+"take": "flood.103.wav",
+"top": {
+"ocean": 0.68,
+"wind_noise_microphone": 0.61,
+"water": 0.61,
+"wind": 0.55,
+"sea_waves": 0.54,
+"aircraft": 0.45,
+"waterfall": 0.34,
+"helicopter": 0.27,
+"music": 0.26
+},
+"clip": 0.0,
+"n": 6
+},
+"tent_slam_1": {
+"score": 0.45,
+"take": "tent_slam_1.154.wav",
+"top": {
+"door": 0.75,
+"door_slam": 0.67,
+"crumpling_crinkling": 0.6,
+"tearing": 0.55,
+"door_sliding": 0.37,
+"music": 0.36,
+"drawer_open_close": 0.32,
+"trombone": 0.31,
+"fly_buzz": 0.31
+},
+"clip": 0.0,
+"n": 6
+},
+"tent_slam_2": {
+"score": 0.55,
+"take": "tent_slam_2.205.wav",
+"top": {
+"boom": 0.86,
+"artillery_fire": 0.76,
+"door": 0.74,
+"gunshot_gunfire": 0.72,
+"whoosh_swoosh_swish": 0.71,
+"door_slam": 0.56,
+"music": 0.52,
+"brass_instrument": 0.46,
+"wind_instrument": 0.45
+},
+"clip": 0.0,
+"n": 6
+},
+"kraken_roar": {
+"score": 0.54,
+"take": "kraken_roar.102.wav",
+"top": {
+"dog_growl": 0.88,
+"toilet_flush": 0.78,
+"pig_oink": 0.78,
+"snoring": 0.75,
+"dog": 0.7,
+"breathing": 0.63,
+"mosquito_buzz": 0.61,
+"music": 0.56,
+"burp": 0.48
+},
+"clip": 0.0,
+"n": 6
+},
+"kraken_pain": {
+"score": 0.72,
+"take": "kraken_pain.101.wav",
+"top": {
+"shout": 0.96,
+"screaming": 0.94,
+"battle_cry": 0.94,
+"nose_blowing": 0.7,
+"crowd": 0.62,
+"yell": 0.6,
+"music": 0.36,
+"sneeze": 0.34,
+"dog": 0.33
+},
+"clip": 0.0,
+"n": 2
+},
+"kraken_die": {
+"score": 0.12,
+"take": "kraken_die.104.wav",
+"top": {
+"music": 0.93,
+"frog": 0.89,
+"frog_croak": 0.87,
+"synthesizer": 0.85,
+"keyboard_musical": 0.85,
+"didgeridoo": 0.85,
+"brass_instrument": 0.79,
+"dog_growl": 0.68,
+"piano": 0.63
+},
+"clip": 0.0,
+"n": 6
+},
+"ice_crack": {
+"score": 0.91,
+"take": "ice_crack.101.wav",
+"top": {
+"firecracker": 0.91,
+"fire_crackle": 0.7,
+"crumpling_crinkling": 0.7,
+"fire": 0.64,
+"crushing": 0.54,
+"fireworks": 0.53,
+"tearing": 0.5,
+"person_walking": 0.48,
+"whoosh_swoosh_swish": 0.47
+},
+"clip": 1e-05,
+"n": 2
+},
+"swim_1": {
+"score": 0.82,
+"take": "swim_1.153.wav",
+"top": {
+"liquid_sloshing": 0.94,
+"insect": 0.89,
+"mosquito_buzz": 0.87,
+"liquid_splashing": 0.82,
+"fly_buzz": 0.79,
+"liquid_squishing": 0.67,
+"water": 0.65,
+"gurgling": 0.4,
+"whoosh_swoosh_swish": 0.39
+},
+"clip": 0.0,
+"n": 4
+},
+"swim_2": {
+"score": 0.0,
+"take": "swim_2.204.wav",
+"top": {
+"fowl": 0.92,
+"crumpling_crinkling": 0.84,
+"wood_cracking": 0.66,
+"tearing": 0.63,
+"liquid_squishing": 0.59,
+"crushing": 0.55,
+"duck_quack": 0.55,
+"person_walking": 0.5,
+"chicken": 0.25
+},
+"clip": 0.0,
+"n": 6
+},
+"amb_town": {
+"score": 0.5,
+"take": "amb_town.105.wav",
+"top": {
+"thunder": 0.88,
+"thunderstorm": 0.87,
+"music": 0.63,
+"wind": 0.52,
+"brass_instrument": 0.46,
+"trombone": 0.46,
+"keyboard_musical": 0.46,
+"wind_noise_microphone": 0.42,
+"eruption": 0.41
+},
+"clip": 0.0,
+"n": 6
+},
+"amb_flip": {
+"score": 0.5,
+"take": "amb_flip.103.wav",
+"top": {
+"liquid_sloshing": 0.81,
+"water": 0.8,
+"liquid_splashing": 0.79,
+"door": 0.7,
+"firecracker": 0.61,
+"music": 0.5,
+"train_horn": 0.5,
+"trombone": 0.47,
+"rail_transport": 0.46
+},
+"clip": 0.0,
+"n": 6
+},
+"flip": {
+"score": 0.39,
+"take": "flip.105.wav",
+"top": {
+"whoosh_swoosh_swish": 0.86,
+"synthesizer": 0.79,
+"keyboard_musical": 0.77,
+"music": 0.72,
+"zipper": 0.51,
+"mosquito_buzz": 0.45,
+"boom": 0.4,
+"eruption": 0.39,
+"artillery_fire": 0.34
+},
+"clip": 0.0,
+"n": 6
+},
+"rubble": {
+"score": 0.99,
+"take": "rubble.102.wav",
+"top": {
+"wood_cracking": 0.99,
+"firecracker": 0.8,
+"fire_crackle": 0.74,
+"fireworks": 0.69,
+"fire": 0.69,
+"frying_food": 0.57,
+"tearing": 0.51,
+"brass_instrument": 0.5,
+"crumpling_crinkling": 0.49
+},
+"clip": 0.0,
+"n": 2
+},
+"amb_keeper": {
+"score": 0.26,
+"take": "amb_keeper.101.wav",
+"top": {
+"music": 0.97,
+"synthesizer": 0.97,
+"keyboard_musical": 0.95,
+"gong": 0.84,
+"percussion": 0.76,
+"piano": 0.74,
+"electric_piano": 0.71,
+"theremin": 0.58,
+"whale_vocalization": 0.57
+},
+"clip": 0.0,
+"n": 6
+},
+"crystal_1": {
+"score": 0.46,
+"take": "crystal_1.156.wav",
+"top": {
+"coin_dropping": 0.9,
+"glass_clink": 0.74,
+"music": 0.46,
+"squeak": 0.28,
+"glass_breaking": 0.21,
+"percussion": 0.19,
+"insect": 0.18,
+"door": 0.16,
+"snake_rattle": 0.14
+},
+"clip": 0.0,
+"n": 6
+},
+"crystal_2": {
+"score": -0.15,
+"take": "crystal_2.201.wav",
+"top": {
+"wood_cracking": 0.98,
+"crushing": 0.75,
+"tearing": 0.66,
+"crumpling_crinkling": 0.63,
+"music": 0.25,
+"coin_dropping": 0.22,
+"brass_instrument": 0.14,
+"keyboard_musical": 0.12,
+"synthesizer": 0.08
+},
+"clip": 0.0,
+"n": 6
+},
+"heavy_step_1": {
+"score": 0.58,
+"take": "heavy_step_1.152.wav",
+"top": {
+"door_slam": 0.82,
+"door": 0.77,
+"mosquito_buzz": 0.69,
+"insect": 0.4,
+"fly_buzz": 0.37,
+"door_sliding": 0.33,
+"music": 0.31,
+"knock": 0.28,
+"hammer": 0.27
+},
+"clip": 0.0,
+"n": 2
+},
+"heavy_step_2": {
+"score": 0.57,
+"take": "heavy_step_2.201.wav",
+"top": {
+"door": 0.79,
+"door_slam": 0.74,
+"hammer": 0.66,
+"knock": 0.57,
+"door_sliding": 0.55,
+"music": 0.36,
+"drawer_open_close": 0.32,
+"mosquito_buzz": 0.31,
+"thump_thud": 0.28
+},
+"clip": 0.0,
+"n": 2
+},
+"heavy_step_3": {
+"score": 0.6,
+"take": "heavy_step_3.251.wav",
+"top": {
+"hammer": 0.87,
+"door": 0.65,
+"door_slam": 0.51,
+"knock": 0.49,
+"music": 0.45,
+"bass_drum": 0.41,
+"drum_kit": 0.38,
+"drum": 0.36,
+"percussion": 0.34
+},
+"clip": 0.0,
+"n": 2
+},
+"shield_1": {
+"score": 0.69,
+"take": "shield_1.151.wav",
+"top": {
+"glass_clink": 0.94,
+"mosquito_buzz": 0.88,
+"glass_breaking": 0.67,
+"hammer": 0.63,
+"dishes_pots_pans": 0.54,
+"fly_buzz": 0.46,
+"insect": 0.46,
+"music": 0.41,
+"cutlery_silverware": 0.41
+},
+"clip": 0.0,
+"n": 2
+},
+"shield_2": {
+"score": 0.6,
+"take": "shield_2.203.wav",
+"top": {
+"glass_clink": 0.89,
+"mosquito_buzz": 0.77,
+"hammer": 0.65,
+"music": 0.48,
+"dishes_pots_pans": 0.42,
+"insect": 0.37,
+"fly_buzz": 0.35,
+"glass_breaking": 0.31,
+"glockenspiel": 0.25
+},
+"clip": 0.0,
+"n": 4
+},
+"shield_3": {
+"score": 0.62,
+"take": "shield_3.254.wav",
+"top": {
+"glass_clink": 0.88,
+"glass_breaking": 0.71,
+"hammer": 0.53,
+"dishes_pots_pans": 0.47,
+"music": 0.44,
+"wind_instrument": 0.4,
+"squeak": 0.32,
+"cutlery_silverware": 0.32,
+"keyboard_musical": 0.23
+},
+"clip": 0.0,
+"n": 4
+},
+"amb_boiler": {
+"score": 0.37,
+"take": "amb_boiler.103.wav",
+"top": {
+"breathing": 0.83,
+"snoring": 0.83,
+"thunder": 0.77,
+"thunderstorm": 0.76,
+"music": 0.67,
+"whoosh_swoosh_swish": 0.45,
+"brass_instrument": 0.43,
+"trombone": 0.39,
+"rain": 0.33
+},
+"clip": 0.0,
+"n": 6
+},
+"amb_shelter": {
+"score": -0.4,
+"take": "amb_shelter.104.wav",
+"top": {
+"music": 0.66,
+"motorcycle": 0.59,
+"synthesizer": 0.58,
+"keyboard_musical": 0.54,
+"piano": 0.38,
+"wind_instrument": 0.33,
+"bassoon": 0.31,
+"engine_accelerating_revving": 0.3,
+"door": 0.28
+},
+"clip": 0.0,
+"n": 6
+},
+"wheel_turn": {
+"score": 0.57,
+"take": "wheel_turn.106.wav",
+"top": {
+"squeak": 0.99,
+"glass_clink": 0.77,
+"air_horn": 0.7,
+"music": 0.68,
+"harmonica": 0.66,
+"brass_instrument": 0.62,
+"trombone": 0.57,
+"emergency_vehicle": 0.45,
+"trumpet": 0.41
+},
+"clip": 0.0,
+"n": 6
+},
+"rocket": {
+"score": 0.57,
+"take": "rocket.101.wav",
+"top": {
+"whoosh_swoosh_swish": 0.98,
+"door": 0.96,
+"door_slam": 0.96,
+"zipper": 0.9,
+"music": 0.68,
+"brass_instrument": 0.6,
+"trombone": 0.55,
+"saxophone": 0.48,
+"wind_instrument": 0.48
+},
+"clip": 0.0,
+"n": 2
+},
+"shield_up": {
+"score": -0.58,
+"take": "shield_up.102.wav",
+"top": {
+"synthesizer": 0.97,
+"music": 0.95,
+"keyboard_musical": 0.93,
+"whoosh_swoosh_swish": 0.85,
+"bass_guitar": 0.59,
+"plucked_string_instrument": 0.58,
+"guitar": 0.56,
+"piano": 0.56,
+"electric_piano": 0.5
+},
+"clip": 0.0,
+"n": 6
+},
+"drone_alert": {
+"score": 0.65,
+"take": "drone_alert.106.wav",
+"top": {
+"bird_chirp_tweet": 0.97,
+"bird": 0.96,
+"bird_vocalization": 0.96,
+"whistling": 0.92,
+"keyboard_musical": 0.54,
+"synthesizer": 0.5,
+"music": 0.4,
+"bird_squawk": 0.25,
+"piano": 0.14
+},
+"clip": 0.0,
+"n": 6
+}
+}
