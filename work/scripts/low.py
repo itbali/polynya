@@ -73,5 +73,5 @@ def build(K,C,src=None):
     bpy.data.objects.remove(hi); bpy.data.meshes.remove(bpy.data.meshes['hi']); lo.name=K; bpy.ops.wm.save_as_mainfile(filepath=f'{ROOT}/work/blend/en_{K}.blend',compress=True); print('LOW',K,round(time.time()-t,1)); return lo
 def get(K,C,force=False):
     p=f'{ROOT}/work/blend/en_{K}.blend'
-    if not force and os.path.exists(p) and os.path.getmtime(p)>os.path.getmtime(f'{ROOT}/work/ml/hi/{K}.npz'): bpy.ops.wm.open_mainfile(filepath=p); return bpy.data.objects[K]
+    if not force and os.path.exists(p) and (not os.path.exists(h:=f'{ROOT}/work/ml/hi/{K}.npz') or os.path.getmtime(p)>os.path.getmtime(h)): bpy.ops.wm.open_mainfile(filepath=p); return bpy.data.objects[K]
     return build(K,C)
